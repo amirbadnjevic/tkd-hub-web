@@ -1,8 +1,8 @@
 {
   "name": "Svenska Cupen Ranking 2026",
   "season": 2026,
-  "updatedAt": "2026-11-08",
-  "sourceUrl": "https://www.svenskataekwondounionen.se/wp-content/uploads/2026/11/Ranking-Svenska-Cupen-1-2-3-2026.pdf",
+  "updatedAt": "2026-12-07",
+  "sourceUrl": "https://usercontent.one/wp/www.svenskataekwondounionen.se/wp-content/uploads/2026/12/Svenska-Masterskapen-2026.pdf",
   "competitions": [
     {
       "id": "sc1",
@@ -18,15 +18,58 @@
     },
     {
       "id": "masterkapen",
-      "name": "Svenska Masterkapen"
+      "name": "Svenska Mästerskapen"
     }
   ],
   "cadetRankings": {
     "name": "Cadet Division",
     "ageGroup": "Kadetter",
-    "completedCompetitions": 3,
+    "completedCompetitions": 4,
     "totalCompetitions": 4,
     "categories": [
+      {
+        "name": "M-33 kg",
+        "categoryId": "se-cadet-m-33",
+        "athleteCount": 3,
+        "rankings": [
+          {
+            "rank": 1,
+            "firstName": "Emir Alp",
+            "lastName": "UYE",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Elias",
+            "lastName": "RISKA",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Ali",
+            "lastName": "ALASADI",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          }
+        ]
+      },
       {
         "name": "M-37 kg",
         "categoryId": "se-cadet-m-37",
@@ -34,19 +77,31 @@
         "rankings": [
           {
             "rank": 1,
+            "firstName": "Pablo",
+            "lastName": "AHRELL",
+            "points": "23.2",
+            "results": {
+              "sc1": "10",
+              "sc2": "3.6",
+              "sc3": "3.6",
+              "masterkapen": "6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 2,
             "firstName": "Marvin",
             "lastName": "SJØDIN",
-            "points": "19.6",
+            "points": "23.2",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "10",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "masterkapen": "3.6"
+            }
           },
           {
-            "rank": 2,
+            "rank": 3,
             "firstName": "Adam",
             "lastName": "DIRAWI",
             "points": "19.6",
@@ -58,31 +113,43 @@
             }
           },
           {
-            "rank": 3,
-            "firstName": "Pablo",
-            "lastName": "AHRELL",
-            "points": "17.2",
-            "results": {
-              "sc1": "10",
-              "sc2": "3.6",
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 4,
             "firstName": "Adrian",
             "lastName": "JOBRAIL",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
+            "firstName": "Sami",
+            "lastName": "PETAJISTO",
+            "points": "12.16",
+            "results": {
+              "sc1": "2.16",
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Vincent",
+            "lastName": "LILJA",
+            "points": "8.64",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "2.16",
+              "sc3": "2.16",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 7,
             "firstName": "Emir Alp",
             "lastName": "UYE",
             "points": "7.92",
@@ -94,7 +161,7 @@
             }
           },
           {
-            "rank": 6,
+            "rank": 8,
             "firstName": "Elias",
             "lastName": "RISKA",
             "points": "6.48",
@@ -103,31 +170,6 @@
               "sc2": "2.16",
               "sc3": "2.16",
               "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: AHRELL Pablo (3:e) → SJØDIN Marvin (1:a)."
-          },
-          {
-            "rank": 7,
-            "firstName": "Vincent",
-            "lastName": "LILJA",
-            "points": "6.48",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "2.16",
-              "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 8,
-            "firstName": "Sami",
-            "lastName": "PETAJISTO",
-            "points": "2.16",
-            "results": {
-              "sc1": "2.16",
-              "sc2": null,
-              "sc3": null,
-              "masterkapen": null
             }
           }
         ]
@@ -135,78 +177,78 @@
       {
         "name": "M-41 kg",
         "categoryId": "se-cadet-m-41",
-        "athleteCount": 8,
+        "athleteCount": 10,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Sebastian",
             "lastName": "AHLBLOM",
-            "points": "20",
+            "points": "30",
             "results": {
               "sc1": null,
               "sc2": "10",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Jesper",
             "lastName": "ØVEGARD",
-            "points": "17.2",
+            "points": "19.36",
             "results": {
               "sc1": "10",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 3,
             "firstName": "Harry",
             "lastName": "HOLGERSSON",
-            "points": "13.2",
+            "points": "19.2",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 4,
-            "firstName": "Elmer",
-            "lastName": "AHRELL",
-            "points": "10.32",
-            "results": {
-              "sc1": "6",
-              "sc2": "2.16",
-              "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 5,
             "firstName": "Gabriel",
             "lastName": "TOUMA",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Elmer",
+            "lastName": "AHRELL",
+            "points": "12.48",
+            "results": {
+              "sc1": "6",
+              "sc2": "2.16",
+              "sc3": "2.16",
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 6,
             "firstName": "Marko",
             "lastName": "BRAHJA",
-            "points": "6.48",
+            "points": "8.64",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
@@ -223,6 +265,19 @@
           },
           {
             "rank": 8,
+            "firstName": "Adan",
+            "lastName": "ERIKSSON",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 9,
             "firstName": "Kirubel",
             "lastName": "FEKADE GEBREMICHAEL",
             "points": "3.6",
@@ -232,76 +287,112 @@
               "sc3": null,
               "masterkapen": null
             }
+          },
+          {
+            "rank": 10,
+            "firstName": "Adam",
+            "lastName": "DIRAWI",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
           }
         ]
       },
       {
         "name": "M-45 kg",
         "categoryId": "se-cadet-m-45",
-        "athleteCount": 9,
+        "athleteCount": 10,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Danilo",
             "lastName": "BENGTSSON",
-            "points": "23.6",
+            "points": "33.6",
             "results": {
               "sc1": "3.6",
               "sc2": "10",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Adib",
             "lastName": "MAMLOUEI",
-            "points": "19.6",
+            "points": "21.76",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 3,
             "firstName": "Oliver",
             "lastName": "TROLLESTAD",
-            "points": "11.76",
+            "points": "15.36",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Philip",
             "lastName": "JOHANSSON",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
-            "firstName": "Aiken",
-            "lastName": "HELLGREN",
-            "points": "6.48",
+            "firstName": "Bleart",
+            "lastName": "GASHI",
+            "points": "10.32",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
-              "sc3": "2.16",
-              "masterkapen": null
+              "sc3": null,
+              "masterkapen": "6"
             }
           },
           {
             "rank": 6,
+            "firstName": "Aiken",
+            "lastName": "HELLGREN",
+            "points": "8.64",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "2.16",
+              "sc3": "2.16",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 7,
+            "firstName": "Dexter",
+            "lastName": "WEIBULL",
+            "points": "6.48",
+            "results": {
+              "sc1": "2.16",
+              "sc2": null,
+              "sc3": "2.16",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 8,
             "firstName": "Kaan",
             "lastName": "HELLSTRÖM",
             "points": "6",
@@ -313,40 +404,27 @@
             }
           },
           {
-            "rank": 7,
-            "firstName": "Dexter",
-            "lastName": "WEIBULL",
-            "points": "4.32",
-            "results": {
-              "sc1": "2.16",
-              "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 8,
-            "firstName": "Bleart",
-            "lastName": "GASHI",
-            "points": "4.32",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "2.16",
-              "sc3": null,
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 9,
             "firstName": "Alex",
             "lastName": "AGREN",
-            "points": "1.51",
+            "points": "3.67",
             "results": {
               "sc1": "1.51",
               "sc2": null,
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 10,
+            "firstName": "Adrian",
+            "lastName": "ALIJANI",
+            "points": "1.51",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "1.51"
             }
           }
         ]
@@ -354,46 +432,59 @@
       {
         "name": "M-49 kg",
         "categoryId": "se-cadet-m-49",
-        "athleteCount": 8,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
             "firstName": "David",
             "lastName": "TASMIM",
-            "points": "26",
+            "points": "29.6",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
-            "firstName": "Bruce",
-            "lastName": "LY",
-            "points": "11.76",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "2.16",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Mio",
             "lastName": "JONSSON",
-            "points": "9.36",
+            "points": "15.36",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 3,
+            "firstName": "Bruce",
+            "lastName": "LY",
+            "points": "15.36",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "2.16",
+              "sc3": "6",
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
+            "firstName": "Joel",
+            "lastName": "OHRBERG",
+            "points": "13.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "3.6",
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 5,
             "firstName": "Noah",
             "lastName": "PETTERSSON",
             "points": "6",
@@ -405,20 +496,19 @@
             }
           },
           {
-            "rank": 5,
-            "firstName": "Joel",
-            "lastName": "OHRBERG",
-            "points": "3.6",
+            "rank": 6,
+            "firstName": "Kaan",
+            "lastName": "HELLSTRÖM",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": null,
-              "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "sc3": "2.16",
+              "masterkapen": "2.16"
+            }
           },
           {
-            "rank": 6,
+            "rank": 7,
             "firstName": "Viktor",
             "lastName": "BRYCKE",
             "points": "3.6",
@@ -430,20 +520,20 @@
             }
           },
           {
-            "rank": 7,
-            "firstName": "Kaan",
-            "lastName": "HELLSTRÖM",
+            "rank": 8,
+            "firstName": "Mutasimbullah",
+            "lastName": "AZIZI",
             "points": "2.16",
             "results": {
               "sc1": null,
               "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
+              "sc3": null,
+              "masterkapen": "2.16"
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: LY Bruce (2:a) → TASMIM David (1:a)."
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
           },
           {
-            "rank": 8,
+            "rank": 9,
             "firstName": "Adrian",
             "lastName": "ALIJANI",
             "points": "2.16",
@@ -459,96 +549,106 @@
       {
         "name": "M-53 kg",
         "categoryId": "se-cadet-m-53",
-        "athleteCount": 14,
+        "athleteCount": 17,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Jakub",
             "lastName": "KROL",
-            "points": "30",
+            "points": "32.16",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 2,
             "firstName": "Elliot",
             "lastName": "SIU",
-            "points": "18",
+            "points": "20.16",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 3,
             "firstName": "Ludwig",
             "lastName": "BRANDT",
-            "points": "9.36",
+            "points": "15.36",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 4,
             "firstName": "Benjamin",
             "lastName": "WESTLUND",
-            "points": "8.71",
+            "points": "10.87",
             "results": {
               "sc1": "1.51",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 5,
+            "firstName": "Liam",
+            "lastName": "RASMUSSON",
+            "points": "10",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 6,
             "firstName": "Joseph",
             "lastName": "HADDAD",
-            "points": "5.83",
+            "points": "9.43",
             "results": {
               "sc1": "2.16",
               "sc2": "1.51",
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 6,
-            "firstName": "Edvin",
-            "lastName": "THUNMARKER",
-            "points": "5.83",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "2.16",
-              "sc3": "1.51",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 7,
             "firstName": "Yesukhei",
             "lastName": "BEKHBAT",
-            "points": "5.76",
+            "points": "9.36",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "masterkapen": "3.6"
+            }
           },
           {
             "rank": 8,
+            "firstName": "Edvin",
+            "lastName": "THUNMARKER",
+            "points": "7.99",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "2.16",
+              "sc3": "1.51",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 9,
             "firstName": "Jon",
             "lastName": "GONZAGA JONSSON",
             "points": "5.76",
@@ -560,7 +660,7 @@
             }
           },
           {
-            "rank": 9,
+            "rank": 10,
             "firstName": "Olle",
             "lastName": "ENTERNÄS",
             "points": "3.67",
@@ -572,7 +672,7 @@
             }
           },
           {
-            "rank": 10,
+            "rank": 11,
             "firstName": "Jayson",
             "lastName": "LETELIER",
             "points": "2.16",
@@ -582,10 +682,10 @@
               "sc3": "2.16",
               "masterkapen": null
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: KROL Jakub (1:a)."
+            "tiebreakNote": "Starkare motstånd (Svenska Cupen 3), förlustkedja: KROL Jakub (1:a)."
           },
           {
-            "rank": 11,
+            "rank": 12,
             "firstName": "Gabriel",
             "lastName": "KHAN",
             "points": "2.16",
@@ -597,7 +697,7 @@
             }
           },
           {
-            "rank": 12,
+            "rank": 13,
             "firstName": "Mohammed",
             "lastName": "TELLO",
             "points": "2.16",
@@ -610,7 +710,7 @@
             "tiebreakNote": "Starkare motstånd (Svenska Cupen 2), förlustkedja: KROL Jakub (1:a)."
           },
           {
-            "rank": 13,
+            "rank": 14,
             "firstName": "Dexter",
             "lastName": "FRITHIOFF",
             "points": "2.16",
@@ -622,7 +722,32 @@
             }
           },
           {
-            "rank": 14,
+            "rank": 15,
+            "firstName": "Noah",
+            "lastName": "PETTERSSON",
+            "points": "1.51",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "1.51"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: RASMUSSON Liam (1:a)."
+          },
+          {
+            "rank": 16,
+            "firstName": "Oscar",
+            "lastName": "ZHENG",
+            "points": "1.51",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "1.51"
+            }
+          },
+          {
+            "rank": 17,
             "firstName": "Liam",
             "lastName": "BURMAN",
             "points": "1.51",
@@ -638,67 +763,78 @@
       {
         "name": "M-57 kg",
         "categoryId": "se-cadet-m-57",
-        "athleteCount": 5,
+        "athleteCount": 6,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Lukas",
             "lastName": "AYOUB",
-            "points": "26",
+            "points": "36",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Alexander",
             "lastName": "MOBERG",
-            "points": "15.6",
+            "points": "21.6",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
-            "firstName": "Elias",
-            "lastName": "ÖSTERLUND",
-            "points": "7.2",
+            "firstName": "Vincent",
+            "lastName": "PREVOLNIK WÄHGEN",
+            "points": "10.8",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: AYOUB Lukas (1:a)."
+              "masterkapen": "3.6"
+            }
           },
           {
             "rank": 4,
-            "firstName": "Vincent",
-            "lastName": "PREVOLNIK WÄHGEN",
-            "points": "7.2",
+            "firstName": "Elias",
+            "lastName": "ÖSTERLUND",
+            "points": "9.36",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 5,
             "firstName": "Quoc Vinh",
             "lastName": "DO",
-            "points": "2.16",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Christian",
+            "lastName": "TIGORA",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
             }
           }
         ]
@@ -706,39 +842,51 @@
       {
         "name": "M-61 kg",
         "categoryId": "se-cadet-m-61",
-        "athleteCount": 3,
+        "athleteCount": 4,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Arkin Aslan",
             "lastName": "SABUNCU",
-            "points": "7",
+            "points": "10.6",
             "results": {
               "sc1": "6",
               "sc2": "1",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
-            "firstName": "Charles",
-            "lastName": "LADHOLM",
-            "points": "3.6",
+            "firstName": "Otis",
+            "lastName": "BERGGREN",
+            "points": "6",
             "results": {
-              "sc1": "3.6",
+              "sc1": null,
               "sc2": null,
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Christian",
             "lastName": "STRANDBERG",
-            "points": "2.16",
+            "points": "4.32",
             "results": {
               "sc1": "2.16",
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Charles",
+            "lastName": "LADHOLM",
+            "points": "3.6",
+            "results": {
+              "sc1": "3.6",
               "sc2": null,
               "sc3": null,
               "masterkapen": null
@@ -749,10 +897,23 @@
       {
         "name": "M-65 kg",
         "categoryId": "se-cadet-m-65",
-        "athleteCount": 2,
+        "athleteCount": 4,
         "rankings": [
           {
             "rank": 1,
+            "firstName": "Mhamad Rayan",
+            "lastName": "KHALOUF",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 2,
             "firstName": "Arkin Aslan",
             "lastName": "SABUNCU",
             "points": "6",
@@ -764,7 +925,20 @@
             }
           },
           {
-            "rank": 2,
+            "rank": 3,
+            "firstName": "Zakaria",
+            "lastName": "SHAHBAKHSH",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 4,
             "firstName": "Christian",
             "lastName": "STRANDBERG",
             "points": "3.6",
@@ -780,18 +954,42 @@
       {
         "name": "M+65 kg",
         "categoryId": "se-cadet-m+65",
-        "athleteCount": 1,
+        "athleteCount": 3,
         "rankings": [
           {
             "rank": 1,
+            "firstName": "Ali",
+            "lastName": "DIRAWI",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
             "firstName": "River",
             "lastName": "DIMOPOULOS",
-            "points": "1",
+            "points": "4.6",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "1",
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Mete",
+            "lastName": "MEHMED",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -805,12 +1003,12 @@
             "rank": 1,
             "firstName": "Dilnura",
             "lastName": "ZAYNIEVA",
-            "points": "3",
+            "points": "4",
             "results": {
               "sc1": "1",
               "sc2": "1",
               "sc3": "1",
-              "masterkapen": null
+              "masterkapen": "1"
             }
           }
         ]
@@ -824,60 +1022,60 @@
             "rank": 1,
             "firstName": "Omayma",
             "lastName": "ALAMI",
-            "points": "26",
+            "points": "36",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Hedda",
             "lastName": "AMLOH",
-            "points": "22",
+            "points": "28",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Maedote",
             "lastName": "GETACHEW",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
-            "firstName": "Elsa",
-            "lastName": "THIDELL",
-            "points": "7.92",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "2.16",
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 5,
             "firstName": "Najma",
             "lastName": "BARREALI",
-            "points": "7.2",
+            "points": "10.8",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Elsa",
+            "lastName": "THIDELL",
+            "points": "10.08",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "2.16",
+              "sc3": "3.6",
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -885,22 +1083,34 @@
       {
         "name": "F-41 kg",
         "categoryId": "se-cadet-f-41",
-        "athleteCount": 5,
+        "athleteCount": 7,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Greta",
             "lastName": "ALDERIN",
-            "points": "22",
+            "points": "32",
             "results": {
               "sc1": "6",
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
+            "firstName": "Mathilde",
+            "lastName": "LIND",
+            "points": "16.8",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "3.6",
+              "sc3": "3.6",
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 3,
             "firstName": "Noyemi",
             "lastName": "BERNDTSON",
             "points": "16",
@@ -908,18 +1118,6 @@
               "sc1": "10",
               "sc2": "6",
               "sc3": null,
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
-            "firstName": "Mathilde",
-            "lastName": "LIND",
-            "points": "10.8",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "3.6",
-              "sc3": "3.6",
               "masterkapen": null
             }
           },
@@ -937,6 +1135,31 @@
           },
           {
             "rank": 5,
+            "firstName": "Serena",
+            "lastName": "ALMUGHRABI",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: ALDERIN Greta (1:a)."
+          },
+          {
+            "rank": 6,
+            "firstName": "Maya",
+            "lastName": "ENEROS PATHAK",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 7,
             "firstName": "Lovisa",
             "lastName": "LUNDGREN",
             "points": "3.6",
@@ -952,18 +1175,18 @@
       {
         "name": "F-44 kg",
         "categoryId": "se-cadet-f-44",
-        "athleteCount": 7,
+        "athleteCount": 8,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Assyria",
             "lastName": "SHAMOON",
-            "points": "19.6",
+            "points": "23.2",
             "results": {
               "sc1": "6",
               "sc2": "10",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
@@ -980,6 +1203,42 @@
           },
           {
             "rank": 3,
+            "firstName": "Linnea",
+            "lastName": "KABRIAL",
+            "points": "13.2",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "3.6",
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Sana",
+            "lastName": "RASULI",
+            "points": "10.8",
+            "results": {
+              "sc1": null,
+              "sc2": "3.6",
+              "sc3": "3.6",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Helga",
+            "lastName": "DINAMARCA",
+            "points": "10",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 6,
             "firstName": "Ruth",
             "lastName": "PAHLSSON",
             "points": "8.16",
@@ -991,45 +1250,19 @@
             }
           },
           {
-            "rank": 4,
-            "firstName": "Sana",
-            "lastName": "RASULI",
-            "points": "7.2",
-            "results": {
-              "sc1": null,
-              "sc2": "3.6",
-              "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 5,
-            "firstName": "Linnea",
-            "lastName": "KABRIAL",
-            "points": "7.2",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "3.6",
-              "sc3": null,
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 6,
+            "rank": 7,
             "firstName": "Naomie",
             "lastName": "LAWSON",
-            "points": "2.16",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: PAHLSSON Ruth (2:a) → EDVINSSON Leona (1:a)."
+              "masterkapen": "2.16"
+            }
           },
           {
-            "rank": 7,
+            "rank": 8,
             "firstName": "Leila",
             "lastName": "KADER",
             "points": "2.16",
@@ -1045,86 +1278,109 @@
       {
         "name": "F-47 kg",
         "categoryId": "se-cadet-f-47",
-        "athleteCount": 7,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
-            "firstName": "Nellie",
-            "lastName": "SHABANI",
-            "points": "19.6",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "6",
-              "sc3": "10",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 2,
             "firstName": "Hermon",
             "lastName": "GETACHEW",
-            "points": "19.6",
+            "points": "29.6",
             "results": {
               "sc1": "6",
               "sc2": "10",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Nellie",
+            "lastName": "SHABANI",
+            "points": "25.6",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "6",
+              "sc3": "10",
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Hedvig",
             "lastName": "HANNESTAD",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Ayla",
             "lastName": "BERGDAHL",
-            "points": "7.92",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
             "firstName": "Laila",
             "lastName": "ABOU SWEID",
-            "points": "5.76",
+            "points": "7.92",
             "results": {
               "sc1": null,
               "sc2": "2.16",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 6,
-            "firstName": "Helga",
-            "lastName": "DINAMARCA",
-            "points": "2.16",
+            "firstName": "Isabel",
+            "lastName": "MONOZ DOVALI",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: SHABANI Nellie (1:a)."
+              "masterkapen": "2.16"
+            }
           },
           {
             "rank": 7,
-            "firstName": "Isabel",
-            "lastName": "MONOZ DOVALI",
+            "firstName": "Ruth",
+            "lastName": "PAHLSSON",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: GETACHEW Hermon (1:a)."
+          },
+          {
+            "rank": 8,
+            "firstName": "Aya",
+            "lastName": "AWADA",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 9,
+            "firstName": "Helga",
+            "lastName": "DINAMARCA",
             "points": "2.16",
             "results": {
               "sc1": null,
@@ -1144,12 +1400,12 @@
             "rank": 1,
             "firstName": "Clara",
             "lastName": "SKÖLD",
-            "points": "22",
+            "points": "32",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
@@ -1168,84 +1424,82 @@
             "rank": 3,
             "firstName": "Emine",
             "lastName": "RUHL",
-            "points": "15.76",
+            "points": "19.36",
             "results": {
               "sc1": "3.6",
               "sc2": "10",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Edda",
             "lastName": "KARLSSON",
-            "points": "7.92",
+            "points": "13.92",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 5,
-            "firstName": "Alicia",
-            "lastName": "KARLSSON",
-            "points": "7.92",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "3.6",
-              "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
-            "rank": 6,
+            "rank": 5,
             "firstName": "Izabella",
             "lastName": "BAAZ",
-            "points": "7.2",
+            "points": "10.8",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Alicia",
+            "lastName": "KARLSSON",
+            "points": "10.08",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "3.6",
+              "sc3": "2.16",
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 7,
+            "firstName": "Izabell",
+            "lastName": "ISAKSSON",
+            "points": "7.99",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "2.16",
+              "sc3": "1.51",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 8,
+            "firstName": "Valentina",
+            "lastName": "POUR MANOUCHEHRI",
+            "points": "6.48",
+            "results": {
+              "sc1": null,
+              "sc2": "2.16",
+              "sc3": "2.16",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 9,
             "firstName": "Elize",
             "lastName": "AVCI KÜÇÜKGÖL",
             "points": "5.83",
             "results": {
               "sc1": "2.16",
               "sc2": "1.51",
-              "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 8,
-            "firstName": "Izabell",
-            "lastName": "ISAKSSON",
-            "points": "5.83",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "2.16",
-              "sc3": "1.51",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 9,
-            "firstName": "Valentina",
-            "lastName": "POUR MANOUCHEHRI",
-            "points": "4.32",
-            "results": {
-              "sc1": null,
-              "sc2": "2.16",
               "sc3": "2.16",
               "masterkapen": null
             }
@@ -1279,22 +1533,34 @@
       {
         "name": "F-55 kg",
         "categoryId": "se-cadet-f-55",
-        "athleteCount": 7,
+        "athleteCount": 11,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Elvira",
             "lastName": "PANTE",
-            "points": "22",
+            "points": "28",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
+            "firstName": "Melody",
+            "lastName": "HOSSEINI",
+            "points": "25.76",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "3.6",
+              "sc3": "10",
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 3,
             "firstName": "Lily",
             "lastName": "ASP",
             "points": "16",
@@ -1306,19 +1572,20 @@
             }
           },
           {
-            "rank": 3,
-            "firstName": "Melody",
-            "lastName": "HOSSEINI",
-            "points": "15.76",
+            "rank": 4,
+            "firstName": "Kajsa",
+            "lastName": "WAHLBERG",
+            "points": "7.2",
             "results": {
-              "sc1": "2.16",
-              "sc2": "3.6",
-              "sc3": "10",
-              "masterkapen": null
-            }
+              "sc1": null,
+              "sc2": null,
+              "sc3": "3.6",
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
           },
           {
-            "rank": 4,
+            "rank": 5,
             "firstName": "Nina",
             "lastName": "FARUQ",
             "points": "7.2",
@@ -1330,7 +1597,7 @@
             }
           },
           {
-            "rank": 5,
+            "rank": 6,
             "firstName": "Liza",
             "lastName": "STADNIICHUK",
             "points": "5.76",
@@ -1342,20 +1609,20 @@
             }
           },
           {
-            "rank": 6,
-            "firstName": "Kajsa",
-            "lastName": "WAHLBERG",
+            "rank": 7,
+            "firstName": "Siri",
+            "lastName": "HOLGERSSON",
             "points": "3.6",
             "results": {
               "sc1": null,
               "sc2": null,
-              "sc3": "3.6",
-              "masterkapen": null
+              "sc3": null,
+              "masterkapen": "3.6"
             },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
           },
           {
-            "rank": 7,
+            "rank": 8,
             "firstName": "Mira",
             "lastName": "SVENSSON",
             "points": "3.6",
@@ -1364,6 +1631,44 @@
               "sc2": null,
               "sc3": null,
               "masterkapen": null
+            }
+          },
+          {
+            "rank": 9,
+            "firstName": "Luna",
+            "lastName": "KÄLLSTRÖM",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: HOSSEINI Melody (1:a)."
+          },
+          {
+            "rank": 10,
+            "firstName": "Musfirah",
+            "lastName": "AFFAF",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: WAHLBERG Kajsa (3:e) → HOSSEINI Melody (1:a)."
+          },
+          {
+            "rank": 11,
+            "firstName": "Ariel",
+            "lastName": "ATARIAN",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -1371,66 +1676,66 @@
       {
         "name": "F-59 kg",
         "categoryId": "se-cadet-f-59",
-        "athleteCount": 6,
+        "athleteCount": 7,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Stephanie",
             "lastName": "FOGELQVIST",
-            "points": "20",
+            "points": "30",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Lamija",
             "lastName": "DZAFIC",
-            "points": "16",
+            "points": "22",
             "results": {
               "sc1": "6",
               "sc2": null,
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Mikaela",
-            "lastName": "SMEDBERG DAOUD",
-            "points": "13.2",
+            "lastName": "DAOUD SMEDBERG",
+            "points": "16.8",
             "results": {
               "sc1": "3.6",
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Mira",
             "lastName": "SVENSSON",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
             "firstName": "Lola",
             "lastName": "HELLBERG",
-            "points": "9.36",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
@@ -1444,6 +1749,18 @@
               "sc3": null,
               "masterkapen": null
             }
+          },
+          {
+            "rank": 7,
+            "firstName": "Unna",
+            "lastName": "TOPIC",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
           }
         ]
       },
@@ -1456,24 +1773,24 @@
             "rank": 1,
             "firstName": "Keira",
             "lastName": "JOHANSSON",
-            "points": "15.6",
+            "points": "21.6",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
             "firstName": "Leona",
             "lastName": "HIR",
-            "points": "13.6",
+            "points": "17.2",
             "results": {
               "sc1": null,
               "sc2": "10",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
@@ -1492,12 +1809,12 @@
             "rank": 4,
             "firstName": "Olivia",
             "lastName": "CASSEBOIS",
-            "points": "5.76",
+            "points": "7.92",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -1507,72 +1824,84 @@
   "juniorRankings": {
     "name": "Junior Division",
     "ageGroup": "Juniorer",
-    "completedCompetitions": 3,
+    "completedCompetitions": 4,
     "totalCompetitions": 4,
     "categories": [
       {
         "name": "M-45 kg",
         "categoryId": "se-junior-m-45",
-        "athleteCount": 5,
+        "athleteCount": 6,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Isa",
             "lastName": "MARWAN",
-            "points": "26",
+            "points": "36",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Axel",
             "lastName": "WIGERUP",
-            "points": "22",
+            "points": "25.6",
             "results": {
               "sc1": "6",
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 3,
             "firstName": "Diako",
             "lastName": "MOHAMMADIAN",
-            "points": "10.8",
+            "points": "16.8",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 4,
             "firstName": "William",
             "lastName": "CRONHIELM",
-            "points": "7.92",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
             "firstName": "Rayan",
             "lastName": "SJÖGREN",
-            "points": "7.2",
+            "points": "9.36",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Yousef",
+            "lastName": "CHEMS MAARIF",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -1586,12 +1915,12 @@
             "rank": 1,
             "firstName": "Mohammad",
             "lastName": "ALAMI",
-            "points": "18",
+            "points": "19",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "1"
             }
           },
           {
@@ -1611,54 +1940,79 @@
       {
         "name": "M-51 kg",
         "categoryId": "se-junior-m-51",
-        "athleteCount": 4,
+        "athleteCount": 6,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Devin",
             "lastName": "POSTI",
-            "points": "23.6",
+            "points": "33.6",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
-            "firstName": "Milo",
-            "lastName": "SJØDIN",
-            "points": "18",
-            "results": {
-              "sc1": "6",
-              "sc2": "6",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Svante",
             "lastName": "WIGERUP",
-            "points": "17.2",
+            "points": "23.2",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Milo",
+            "lastName": "SJØDIN",
+            "points": "21.6",
+            "results": {
+              "sc1": "6",
+              "sc2": "6",
+              "sc3": "6",
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Dylan",
             "lastName": "DANIELSSON",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Mohammed",
+            "lastName": "TELLO",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: WIGERUP Svante (2:a) → POSTI Devin (1:a)."
+          },
+          {
+            "rank": 6,
+            "firstName": "Liam",
+            "lastName": "HILLI",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -1672,24 +2026,24 @@
             "rank": 1,
             "firstName": "Kevin",
             "lastName": "JOHANSSON",
-            "points": "23.6",
+            "points": "33.6",
             "results": {
               "sc1": "10",
               "sc2": "3.6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Jacob",
             "lastName": "TASMIM",
-            "points": "18",
+            "points": "24",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
@@ -1706,27 +2060,27 @@
           },
           {
             "rank": 4,
-            "firstName": "Leo",
-            "lastName": "EKLUND",
-            "points": "3.6",
-            "results": {
-              "sc1": null,
-              "sc2": null,
-              "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 5,
             "firstName": "Mohamad",
             "lastName": "SALHA",
-            "points": "3.6",
+            "points": "7.2",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: JOHANSSON Kevin (1:a)."
+          },
+          {
+            "rank": 5,
+            "firstName": "Leo",
+            "lastName": "EKLUND",
+            "points": "7.2",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "3.6",
+              "masterkapen": "3.6"
             }
           },
           {
@@ -1746,46 +2100,58 @@
       {
         "name": "M-59 kg",
         "categoryId": "se-junior-m-59",
-        "athleteCount": 12,
+        "athleteCount": 13,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Zack",
             "lastName": "CLINT",
-            "points": "26",
+            "points": "32",
             "results": {
               "sc1": "6",
               "sc2": "10",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
-            "firstName": "Anton",
-            "lastName": "POGARCIC",
-            "points": "15.76",
-            "results": {
-              "sc1": "10",
-              "sc2": "2.16",
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Daniel",
             "lastName": "GHADDAR",
-            "points": "13.2",
+            "points": "23.2",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Anton",
+            "lastName": "POGARCIC",
+            "points": "17.92",
+            "results": {
+              "sc1": "10",
+              "sc2": "2.16",
+              "sc3": "3.6",
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 4,
+            "firstName": "Nivar",
+            "lastName": "AHMED",
+            "points": "11.76",
+            "results": {
+              "sc1": null,
+              "sc2": "6",
+              "sc3": "2.16",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
             "firstName": "Lukas",
             "lastName": "KNUDSEN",
             "points": "10.8",
@@ -1797,44 +2163,43 @@
             }
           },
           {
-            "rank": 5,
-            "firstName": "Nivar",
-            "lastName": "AHMED",
-            "points": "8.16",
-            "results": {
-              "sc1": null,
-              "sc2": "6",
-              "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 6,
             "firstName": "Kevin",
             "lastName": "BENGTSSON",
-            "points": "5.83",
+            "points": "7.99",
             "results": {
               "sc1": "2.16",
               "sc2": "1.51",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 7,
+            "firstName": "Jorden",
+            "lastName": "KHAN",
+            "points": "7.27",
+            "results": {
+              "sc1": null,
+              "sc2": "2.16",
+              "sc3": "1.51",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 8,
             "firstName": "Fady",
             "lastName": "GHARBI",
-            "points": "4.32",
+            "points": "6.48",
             "results": {
               "sc1": null,
               "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: GHADDAR Daniel (2:a) → CLINT Zack (1:a)."
+              "masterkapen": "2.16"
+            }
           },
           {
-            "rank": 8,
+            "rank": 9,
             "firstName": "Mohamed",
             "lastName": "WAEL ABDELGHANI",
             "points": "4.32",
@@ -1844,19 +2209,6 @@
               "sc3": "2.16",
               "masterkapen": null
             }
-          },
-          {
-            "rank": 9,
-            "firstName": "Jorden",
-            "lastName": "KHAN",
-            "points": "3.67",
-            "results": {
-              "sc1": null,
-              "sc2": "2.16",
-              "sc3": "1.51",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: AHMED Nivar (5:e) → CLINT Zack (1:a)."
           },
           {
             "rank": 10,
@@ -1872,6 +2224,19 @@
           },
           {
             "rank": 11,
+            "firstName": "Charlie",
+            "lastName": "GILLNER",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 12,
             "firstName": "Altin",
             "lastName": "LAJQI",
             "points": "2.16",
@@ -1884,7 +2249,7 @@
             "tiebreakNote": "Starkare motstånd (Svenska Cupen 1), förlustkedja: POGARCIC Anton (1:a)."
           },
           {
-            "rank": 12,
+            "rank": 13,
             "firstName": "Tim",
             "lastName": "WELIN",
             "points": "2.16",
@@ -1906,12 +2271,12 @@
             "rank": 1,
             "firstName": "Victor",
             "lastName": "SETTVIK",
-            "points": "22",
+            "points": "28",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
@@ -1928,26 +2293,27 @@
           },
           {
             "rank": 3,
-            "firstName": "Elliot",
-            "lastName": "OLOFSSON",
-            "points": "7.2",
-            "results": {
-              "sc1": "3.6",
-              "sc2": null,
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 4,
             "firstName": "Theo",
             "lastName": "ÅBERG",
-            "points": "5.76",
+            "points": "9.36",
             "results": {
               "sc1": "3.6",
               "sc2": "2.16",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 4,
+            "firstName": "Elliot",
+            "lastName": "OLOFSSON",
+            "points": "9.36",
+            "results": {
+              "sc1": "3.6",
+              "sc2": null,
+              "sc3": "3.6",
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -1955,34 +2321,47 @@
       {
         "name": "M-68 kg",
         "categoryId": "se-junior-m-68",
-        "athleteCount": 7,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
-            "firstName": "Ihor",
-            "lastName": "HALCHYNSKYI",
-            "points": "26",
-            "results": {
-              "sc1": "10",
-              "sc2": "6",
-              "sc3": "10",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 2,
             "firstName": "Hugo",
             "lastName": "ÅMAN",
-            "points": "22",
+            "points": "32",
             "results": {
               "sc1": "6",
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 2,
+            "firstName": "Ihor",
+            "lastName": "HALCHYNSKYI",
+            "points": "32",
+            "results": {
+              "sc1": "10",
+              "sc2": "6",
+              "sc3": "10",
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
+            "firstName": "Altin",
+            "lastName": "SHKUPOLLI",
+            "points": "10.8",
+            "results": {
+              "sc1": null,
+              "sc2": "3.6",
+              "sc3": "3.6",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 4,
             "firstName": "Ali",
             "lastName": "DIRAWI",
             "points": "7.92",
@@ -1992,10 +2371,10 @@
               "sc3": "3.6",
               "masterkapen": null
             },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+            "tiebreakNote": "Bästa placering i Svenska Cupen 3."
           },
           {
-            "rank": 4,
+            "rank": 5,
             "firstName": "Arjun",
             "lastName": "JASSAL",
             "points": "7.92",
@@ -2005,10 +2384,10 @@
               "sc3": "2.16",
               "masterkapen": null
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: DIRAWI Ali (3:e) → HALCHYNSKYI Ihor (1:a)."
+            "tiebreakNote": "Starkare motstånd (Svenska Cupen 3), förlustkedja: DIRAWI Ali (3:e) → HALCHYNSKYI Ihor (1:a)."
           },
           {
-            "rank": 5,
+            "rank": 6,
             "firstName": "Mete",
             "lastName": "MEHMED",
             "points": "7.92",
@@ -2016,18 +2395,6 @@
               "sc1": "3.6",
               "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 6,
-            "firstName": "Altin",
-            "lastName": "SHKUPOLLI",
-            "points": "7.2",
-            "results": {
-              "sc1": null,
-              "sc2": "3.6",
-              "sc3": "3.6",
               "masterkapen": null
             }
           },
@@ -2042,28 +2409,64 @@
               "sc3": "2.16",
               "masterkapen": null
             }
+          },
+          {
+            "rank": 8,
+            "firstName": "Lewis",
+            "lastName": "AHOYO",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 9,
+            "firstName": "Gabriel",
+            "lastName": "CAHN",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
           }
         ]
       },
       {
         "name": "M-73 kg",
         "categoryId": "se-junior-m-73",
-        "athleteCount": 5,
+        "athleteCount": 8,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Anatolii",
             "lastName": "BIGUN",
-            "points": "12",
+            "points": "18",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
+            "firstName": "Marwan",
+            "lastName": "QABLI",
+            "points": "15.76",
+            "results": {
+              "sc1": null,
+              "sc2": "2.16",
+              "sc3": "3.6",
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 3,
             "firstName": "Diego",
             "lastName": "ÅBERG",
             "points": "9.6",
@@ -2075,19 +2478,44 @@
             }
           },
           {
-            "rank": 3,
-            "firstName": "Marwan",
-            "lastName": "QABLI",
-            "points": "5.76",
+            "rank": 4,
+            "firstName": "Max",
+            "lastName": "GRANLÖF",
+            "points": "4.32",
             "results": {
               "sc1": null,
-              "sc2": "2.16",
-              "sc3": "3.6",
-              "masterkapen": null
+              "sc2": null,
+              "sc3": "2.16",
+              "masterkapen": "2.16"
             }
           },
           {
-            "rank": 4,
+            "rank": 5,
+            "firstName": "Nahro",
+            "lastName": "AL-JABARI",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: QABLI Marwan (1:a)."
+          },
+          {
+            "rank": 6,
+            "firstName": "Lukas",
+            "lastName": "TOFTEVALL",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 7,
             "firstName": "Leonardo",
             "lastName": "LY",
             "points": "3.6",
@@ -2099,15 +2527,58 @@
             }
           },
           {
-            "rank": 5,
-            "firstName": "Max",
-            "lastName": "GRANLÖF",
+            "rank": 8,
+            "firstName": "Abdulrahman",
+            "lastName": "BASHOURY",
             "points": "2.16",
             "results": {
               "sc1": null,
               "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M-78 kg",
+        "categoryId": "se-junior-m-78",
+        "athleteCount": 3,
+        "rankings": [
+          {
+            "rank": 1,
+            "firstName": "Diego",
+            "lastName": "ÅBERG",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Karam",
+            "lastName": "AL KHOULI",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Erik",
+            "lastName": "SARAGURO MALDONADO",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -2115,46 +2586,83 @@
       {
         "name": "M+78 kg",
         "categoryId": "se-junior-m+78",
-        "athleteCount": 4,
+        "athleteCount": 7,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Sebastian",
             "lastName": "LIND",
-            "points": "15.6",
+            "points": "21.6",
             "results": {
               "sc1": "3.6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
             "firstName": "Sebastian",
             "lastName": "HEDBERG WENEMYR",
-            "points": "11.76",
+            "points": "15.36",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 3,
             "firstName": "Hassan",
             "lastName": "JHAN",
-            "points": "3.6",
+            "points": "13.6",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 4,
+            "firstName": "Rayan",
+            "lastName": "ALHAMWI",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Lukas Gabriel",
+            "lastName": "HANSEN",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: JHAN Hassan (1:a)."
+          },
+          {
+            "rank": 6,
+            "firstName": "Leon",
+            "lastName": "ARVEDSEN RASHITI",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 7,
             "firstName": "Caspian",
             "lastName": "SIMUNOV",
             "points": "2.16",
@@ -2170,34 +2678,46 @@
       {
         "name": "F-42 kg",
         "categoryId": "se-junior-f-42",
-        "athleteCount": 4,
+        "athleteCount": 5,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Liwia",
             "lastName": "WIDENLOU",
-            "points": "16",
+            "points": "26",
             "results": {
               "sc1": null,
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Isa",
             "lastName": "GERON YOUSRI",
-            "points": "13.2",
+            "points": "19.2",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
+            "firstName": "Astrid",
+            "lastName": "GUSTAFSSON",
+            "points": "11.52",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "3.6",
+              "sc3": "2.16",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 4,
             "firstName": "Sigrid",
             "lastName": "JOHNSSON",
             "points": "9.6",
@@ -2209,15 +2729,15 @@
             }
           },
           {
-            "rank": 4,
-            "firstName": "Astrid",
-            "lastName": "GUSTAFSSON",
-            "points": "7.92",
+            "rank": 5,
+            "firstName": "Nikita",
+            "lastName": "WISTRAND",
+            "points": "3.6",
             "results": {
-              "sc1": "2.16",
-              "sc2": "3.6",
-              "sc3": "2.16",
-              "masterkapen": null
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
             }
           }
         ]
@@ -2229,26 +2749,27 @@
         "rankings": [
           {
             "rank": 1,
-            "firstName": "Ajla",
-            "lastName": "HADZIHRUSTIC",
-            "points": "15.6",
-            "results": {
-              "sc1": "6",
-              "sc2": "3.6",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 2,
             "firstName": "Nelly",
             "lastName": "LE NGUYEN",
-            "points": "13.2",
+            "points": "19.2",
             "results": {
               "sc1": "3.6",
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 2,
+            "firstName": "Ajla",
+            "lastName": "HADZIHRUSTIC",
+            "points": "19.2",
+            "results": {
+              "sc1": "6",
+              "sc2": "3.6",
+              "sc3": "6",
+              "masterkapen": "3.6"
             }
           },
           {
@@ -2274,24 +2795,24 @@
             "rank": 1,
             "firstName": "Nazaah",
             "lastName": "WALIULLAH",
-            "points": "6",
+            "points": "12",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
             "firstName": "Dalia",
             "lastName": "HODZIC",
-            "points": "4.6",
+            "points": "8.2",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "1",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
@@ -2315,87 +2836,87 @@
         "rankings": [
           {
             "rank": 1,
-            "firstName": "Ajla",
-            "lastName": "BEHRAM",
-            "points": "26",
-            "results": {
-              "sc1": "10",
-              "sc2": "10",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 2,
             "firstName": "Diana",
             "lastName": "HAJJARI",
-            "points": "22",
+            "points": "32",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Ajla",
+            "lastName": "BEHRAM",
+            "points": "29.6",
+            "results": {
+              "sc1": "10",
+              "sc2": "10",
+              "sc3": "6",
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 3,
             "firstName": "Märta",
             "lastName": "STRIDSMAN",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Lilly",
             "lastName": "NILSSON BERNAU",
-            "points": "7.2",
+            "points": "13.2",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 5,
             "firstName": "Salma",
             "lastName": "HUSSEIN",
-            "points": "3.6",
+            "points": "5.76",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 6,
-            "firstName": "Ella",
-            "lastName": "CRONHIELM",
-            "points": "2.16",
-            "results": {
-              "sc1": null,
-              "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 7,
             "firstName": "Stella",
             "lastName": "BYSTRÖM",
-            "points": "2.16",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": "2.16",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: HAJJARI Diana (1:a)."
+          },
+          {
+            "rank": 7,
+            "firstName": "Ella",
+            "lastName": "CRONHIELM",
+            "points": "4.32",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "2.16",
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -2403,54 +2924,54 @@
       {
         "name": "F-52 kg",
         "categoryId": "se-junior-f-52",
-        "athleteCount": 9,
+        "athleteCount": 10,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Vendla",
             "lastName": "WIDZ",
-            "points": "20",
+            "points": "30",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
-            "firstName": "Saga",
-            "lastName": "SANDIN",
-            "points": "15.76",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "3.6",
-              "sc3": "10",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Tova",
             "lastName": "KRISTOFFERSSON",
-            "points": "15.6",
+            "points": "21.6",
             "results": {
               "sc1": "3.6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Saga",
+            "lastName": "SANDIN",
+            "points": "19.36",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "3.6",
+              "sc3": "10",
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Emelie",
             "lastName": "KRAIT",
-            "points": "9.36",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
@@ -2479,6 +3000,19 @@
           },
           {
             "rank": 7,
+            "firstName": "Elona",
+            "lastName": "BEJTULLAHU",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 8,
             "firstName": "Filuca",
             "lastName": "DUE BYSTRÖM HANSEN",
             "points": "3.6",
@@ -2490,7 +3024,7 @@
             }
           },
           {
-            "rank": 8,
+            "rank": 9,
             "firstName": "Isabella",
             "lastName": "DALSTED",
             "points": "2.16",
@@ -2503,7 +3037,7 @@
             "tiebreakNote": "Starkare motstånd (Svenska Cupen 1), förlustkedja: KRISTOFFERSSON Tova (3:e) → WIDZ Vendla (1:a)."
           },
           {
-            "rank": 9,
+            "rank": 10,
             "firstName": "Stella",
             "lastName": "BYSTRÖM",
             "points": "2.16",
@@ -2523,6 +3057,18 @@
         "rankings": [
           {
             "rank": 1,
+            "firstName": "Novalie",
+            "lastName": "GUSTAVSSON",
+            "points": "23.2",
+            "results": {
+              "sc1": "10",
+              "sc2": "3.6",
+              "sc3": "6",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 2,
             "firstName": "Evelina",
             "lastName": "ZUMERI",
             "points": "22.16",
@@ -2534,31 +3080,55 @@
             }
           },
           {
-            "rank": 2,
-            "firstName": "Novalie",
-            "lastName": "GUSTAVSSON",
-            "points": "19.6",
-            "results": {
-              "sc1": "10",
-              "sc2": "3.6",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 3,
-            "firstName": "Tove",
-            "lastName": "HELLGREN",
-            "points": "11.76",
+            "firstName": "Isabella",
+            "lastName": "DALSTEDT",
+            "points": "14.32",
             "results": {
-              "sc1": "3.6",
-              "sc2": "6",
+              "sc1": null,
+              "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 4,
+            "firstName": "Tove",
+            "lastName": "HELLGREN",
+            "points": "13.92",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "6",
+              "sc3": "2.16",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Leona",
+            "lastName": "HELLGREN",
+            "points": "11.52",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "2.16",
+              "sc3": "3.6",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Thelma",
+            "lastName": "JOHANSSON",
+            "points": "10.32",
+            "results": {
+              "sc1": "2.16",
+              "sc2": "2.16",
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 7,
             "firstName": "Elona",
             "lastName": "BEJTULLAHU",
             "points": "9.6",
@@ -2570,78 +3140,40 @@
             }
           },
           {
-            "rank": 5,
-            "firstName": "Leona",
-            "lastName": "HELLGREN",
-            "points": "9.36",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "2.16",
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 6,
-            "firstName": "Isabella",
-            "lastName": "DALSTED",
-            "points": "4.32",
+            "rank": 8,
+            "firstName": "Filuca",
+            "lastName": "DUE BYSTRÖM HANSEN",
+            "points": "7.2",
             "results": {
               "sc1": null,
-              "sc2": "2.16",
-              "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: GUSTAVSSON Novalie (2:a) → ZUMERI Evelina (1:a)."
-          },
-          {
-            "rank": 7,
-            "firstName": "Ada",
-            "lastName": "OZYAPAR",
-            "points": "4.32",
-            "results": {
-              "sc1": "2.16",
               "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 8,
-            "firstName": "Thelma",
-            "lastName": "JOHANSSON",
-            "points": "4.32",
-            "results": {
-              "sc1": "2.16",
-              "sc2": "2.16",
-              "sc3": null,
-              "masterkapen": null
+              "sc3": "3.6",
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 9,
-            "firstName": "Filuca",
-            "lastName": "DUE BYSTRÖM HANSEN",
-            "points": "3.6",
+            "firstName": "Ada",
+            "lastName": "OZYAPAR",
+            "points": "6.48",
             "results": {
-              "sc1": null,
+              "sc1": "2.16",
               "sc2": null,
-              "sc3": "3.6",
-              "masterkapen": null
+              "sc3": "2.16",
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 10,
             "firstName": "Jolie",
             "lastName": "ÖSTERLIN",
-            "points": "2.16",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "masterkapen": "2.16"
+            }
           },
           {
             "rank": 11,
@@ -2660,22 +3192,47 @@
       {
         "name": "F-59 kg",
         "categoryId": "se-junior-f-59",
-        "athleteCount": 6,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Isabel",
             "lastName": "LINDQUIST",
-            "points": "10.6",
+            "points": "14.2",
             "results": {
               "sc1": "1",
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
+            "firstName": "Alma",
+            "lastName": "ABBAS",
+            "points": "10.8",
+            "results": {
+              "sc1": null,
+              "sc2": "3.6",
+              "sc3": "3.6",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Evelina",
+            "lastName": "ZUMERI",
+            "points": "10",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "10"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 4,
             "firstName": "Stephanie",
             "lastName": "FOGELQVIST",
             "points": "10",
@@ -2687,44 +3244,57 @@
             }
           },
           {
-            "rank": 3,
-            "firstName": "Alma",
-            "lastName": "ABBAS",
-            "points": "7.2",
-            "results": {
-              "sc1": null,
-              "sc2": "3.6",
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 4,
-            "firstName": "Tove",
-            "lastName": "ANDERLYCKE",
-            "points": "6",
-            "results": {
-              "sc1": null,
-              "sc2": null,
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 5,
             "firstName": "Fabiola",
             "lastName": "DANIELSSON",
-            "points": "2.16",
+            "points": "8.16",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "6"
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: FOGELQVIST Stephanie (1:a)."
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
           },
           {
             "rank": 6,
+            "firstName": "Tove",
+            "lastName": "ANDERLYCKE",
+            "points": "8.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "6",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 7,
+            "firstName": "Samira",
+            "lastName": "SULAEVA",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: DANIELSSON Fabiola (2:a) → ZUMERI Evelina (1:a)."
+          },
+          {
+            "rank": 8,
+            "firstName": "Ida",
+            "lastName": "TRAN",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 9,
             "firstName": "Princess",
             "lastName": "ZOE PASALIC",
             "points": "2.16",
@@ -2740,55 +3310,78 @@
       {
         "name": "F-63 kg",
         "categoryId": "se-junior-f-63",
-        "athleteCount": 4,
+        "athleteCount": 6,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Phoebe",
             "lastName": "MADIUS",
-            "points": "23.6",
+            "points": "33.6",
             "results": {
               "sc1": "3.6",
               "sc2": "10",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Athena",
             "lastName": "MAURITZSSON",
-            "points": "18",
+            "points": "24",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
-            "firstName": "Minnah",
-            "lastName": "SHEMESANI",
-            "points": "7.2",
+            "firstName": "Sanna",
+            "lastName": "ABOU SWEID",
+            "points": "10.8",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: MADIUS Phoebe (1:a)."
+              "masterkapen": "3.6"
+            }
           },
           {
             "rank": 4,
-            "firstName": "Sanna",
-            "lastName": "ABOU SWEID",
-            "points": "7.2",
+            "firstName": "Minnah",
+            "lastName": "SHEMESANI",
+            "points": "9.36",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Greta",
+            "lastName": "BERGMAN",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Olivia",
+            "lastName": "HALL",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -2796,42 +3389,42 @@
       {
         "name": "F-68 kg",
         "categoryId": "se-junior-f-68",
-        "athleteCount": 8,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Adele",
             "lastName": "LOOF",
-            "points": "22",
+            "points": "32",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Hilana",
             "lastName": "SABAH",
-            "points": "16",
+            "points": "22",
             "results": {
               "sc1": null,
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Ester",
             "lastName": "WALLGREN",
-            "points": "9.36",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
@@ -2848,6 +3441,19 @@
           },
           {
             "rank": 5,
+            "firstName": "Alva",
+            "lastName": "AHLGREN",
+            "points": "5.76",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "2.16",
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 6,
             "firstName": "Olivia",
             "lastName": "HALL",
             "points": "5.76",
@@ -2859,35 +3465,33 @@
             }
           },
           {
-            "rank": 6,
-            "firstName": "Alva",
-            "lastName": "AHLGREN",
-            "points": "2.16",
-            "results": {
-              "sc1": null,
-              "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: SABAH Hilana (2:a) → LOOF Adele (1:a)."
-          },
-          {
             "rank": 7,
-            "firstName": "Melanie",
-            "lastName": "SVENSSON",
-            "points": "2.16",
+            "firstName": "Vasilisa",
+            "lastName": "MITRAKOVA",
+            "points": "4.32",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: MUSANA Abigail (3:e) → LOOF Adele (1:a)."
+              "masterkapen": "2.16"
+            }
           },
           {
             "rank": 8,
-            "firstName": "Vasilisa",
-            "lastName": "MITRAKOVA",
+            "firstName": "Hilda",
+            "lastName": "HEDSTROM",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 9,
+            "firstName": "Melanie",
+            "lastName": "SVENSSON",
             "points": "2.16",
             "results": {
               "sc1": null,
@@ -2907,36 +3511,36 @@
             "rank": 1,
             "firstName": "Annie",
             "lastName": "HÄGG",
-            "points": "10.6",
+            "points": "14.2",
             "results": {
               "sc1": "3.6",
               "sc2": "1",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
             "firstName": "Abigail",
             "lastName": "MUSANA",
-            "points": "6",
+            "points": "12",
             "results": {
               "sc1": "6",
               "sc2": null,
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Alma",
             "lastName": "ÖSTERLUND",
-            "points": "5.76",
+            "points": "7.92",
             "results": {
               "sc1": "2.16",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -2946,7 +3550,7 @@
   "seniorRankings": {
     "name": "Senior Division",
     "ageGroup": "Seniorer",
-    "completedCompetitions": 3,
+    "completedCompetitions": 4,
     "totalCompetitions": 4,
     "categories": [
       {
@@ -2956,26 +3560,26 @@
         "rankings": [
           {
             "rank": 1,
-            "firstName": "Arian",
-            "lastName": "MIAKHEL",
-            "points": "10.6",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "6",
-              "sc3": "1",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 2,
             "firstName": "Anis",
             "lastName": "IBDOW",
-            "points": "9.6",
+            "points": "15.6",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Arian",
+            "lastName": "MIAKHEL",
+            "points": "14.2",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "6",
+              "sc3": "1",
+              "masterkapen": "3.6"
             }
           }
         ]
@@ -2983,34 +3587,59 @@
       {
         "name": "M-58 kg",
         "categoryId": "se-senior-m-58",
-        "athleteCount": 6,
+        "athleteCount": 7,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Mussa",
             "lastName": "MARWAN",
-            "points": "19.6",
+            "points": "29.6",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Albara",
             "lastName": "ALAMI",
-            "points": "15.6",
+            "points": "21.6",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
+            "firstName": "Kevin",
+            "lastName": "ANDREIC",
+            "points": "5.76",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "2.16",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Martin",
+            "lastName": "HARATI",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 5,
             "firstName": "Alexander",
             "lastName": "SEGERDAHL",
             "points": "3.6",
@@ -3023,7 +3652,7 @@
             "tiebreakNote": "Starkare motstånd (Svenska Cupen 1), förlustkedja: MARWAN Mussa (1:a)."
           },
           {
-            "rank": 4,
+            "rank": 6,
             "firstName": "Jorden",
             "lastName": "KHAN",
             "points": "3.6",
@@ -3035,20 +3664,7 @@
             }
           },
           {
-            "rank": 5,
-            "firstName": "Kevin",
-            "lastName": "ANDREIC",
-            "points": "2.16",
-            "results": {
-              "sc1": null,
-              "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
-          },
-          {
-            "rank": 6,
+            "rank": 7,
             "firstName": "Sef",
             "lastName": "JARRAR",
             "points": "2.16",
@@ -3064,34 +3680,47 @@
       {
         "name": "M-63 kg",
         "categoryId": "se-senior-m-63",
-        "athleteCount": 3,
+        "athleteCount": 4,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Josef",
             "lastName": "ALAMI",
-            "points": "18",
+            "points": "24",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
             "firstName": "Sherif",
             "lastName": "BADJIE ERIKSSON",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 3,
+            "firstName": "Josef",
+            "lastName": "KARIM",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 4,
             "firstName": "Salman",
             "lastName": "HEYDARI",
             "points": "2.16",
@@ -3113,48 +3742,48 @@
             "rank": 1,
             "firstName": "Markus",
             "lastName": "RIBBESTAD",
-            "points": "22",
+            "points": "32",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Aria",
             "lastName": "PADISAR",
-            "points": "13.2",
+            "points": "19.2",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Oscar",
             "lastName": "LARSSON",
-            "points": "7.92",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Herman",
             "lastName": "HARJESTROM",
-            "points": "3.6",
+            "points": "7.2",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           }
         ]
@@ -3162,55 +3791,66 @@
       {
         "name": "M-74 kg",
         "categoryId": "se-senior-m-74",
-        "athleteCount": 4,
+        "athleteCount": 5,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Ali",
             "lastName": "ALIAN",
-            "points": "20",
+            "points": "30",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Kevin",
             "lastName": "SOUAID",
-            "points": "9.6",
+            "points": "15.6",
             "results": {
               "sc1": "3.6",
               "sc2": "6",
               "sc3": null,
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i Svenska Cupen 2."
+              "masterkapen": "6"
+            }
           },
           {
             "rank": 3,
             "firstName": "Robin",
             "lastName": "JOHANSSON",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Anton",
             "lastName": "NILSSON",
-            "points": "7.2",
+            "points": "10.8",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Oscar",
+            "lastName": "SETTVIK",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -3218,34 +3858,71 @@
       {
         "name": "M-80 kg",
         "categoryId": "se-senior-m-80",
-        "athleteCount": 7,
+        "athleteCount": 8,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Linus",
             "lastName": "VESTERLUND",
-            "points": "17",
+            "points": "27",
             "results": {
               "sc1": "6",
               "sc2": "1",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Tim",
             "lastName": "ÖDLING HEDQVIST",
-            "points": "9.6",
+            "points": "15.6",
             "results": {
               "sc1": "3.6",
               "sc2": null,
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
+            "firstName": "Raika",
+            "lastName": "RASHIDI",
+            "points": "5.76",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "2.16",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Nermin",
+            "lastName": "HODZIC",
+            "points": "4.32",
+            "results": {
+              "sc1": "2.16",
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Mohammed",
+            "lastName": "CHEHADE",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 6,
             "firstName": "Tim",
             "lastName": "SVENNING",
             "points": "3.6",
@@ -3255,10 +3932,10 @@
               "sc3": "3.6",
               "masterkapen": null
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: VESTERLUND Linus (1:a)."
+            "tiebreakNote": "Starkare motstånd (Svenska Cupen 3), förlustkedja: VESTERLUND Linus (1:a)."
           },
           {
-            "rank": 4,
+            "rank": 7,
             "firstName": "Anton",
             "lastName": "NILSSON",
             "points": "3.6",
@@ -3270,7 +3947,7 @@
             }
           },
           {
-            "rank": 5,
+            "rank": 8,
             "firstName": "Jonah",
             "lastName": "STENILS",
             "points": "2.16",
@@ -3279,31 +3956,6 @@
               "sc2": null,
               "sc3": "2.16",
               "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: SVENNING Tim (3:e) → VESTERLUND Linus (1:a)."
-          },
-          {
-            "rank": 6,
-            "firstName": "Raika",
-            "lastName": "RASHIDI",
-            "points": "2.16",
-            "results": {
-              "sc1": null,
-              "sc2": null,
-              "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 7,
-            "firstName": "Nermin",
-            "lastName": "HODZIC",
-            "points": "2.16",
-            "results": {
-              "sc1": "2.16",
-              "sc2": null,
-              "sc3": null,
-              "masterkapen": null
             }
           }
         ]
@@ -3311,30 +3963,66 @@
       {
         "name": "M-87 kg",
         "categoryId": "se-senior-m-87",
-        "athleteCount": 2,
+        "athleteCount": 5,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Rasmus",
             "lastName": "BRADING",
-            "points": "13",
+            "points": "16.6",
             "results": {
               "sc1": "1",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
             "firstName": "Emilio",
             "lastName": "VALLEJOS TAPIA",
-            "points": "7.2",
+            "points": "10.8",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Matheo",
+            "lastName": "LAWSON",
+            "points": "10",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Moses",
+            "lastName": "ALLERSTRAND",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Oscar",
+            "lastName": "LINERUTH",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -3342,42 +4030,91 @@
       {
         "name": "M+87 kg",
         "categoryId": "se-senior-m+87",
-        "athleteCount": 3,
+        "athleteCount": 7,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Samiallah",
             "lastName": "AFZALI",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
-            "firstName": "Daniel",
-            "lastName": "WESTER",
-            "points": "6",
+            "firstName": "Abdrahman",
+            "lastName": "CHERIF",
+            "points": "10",
             "results": {
               "sc1": null,
               "sc2": null,
-              "sc3": "6",
-              "masterkapen": null
+              "sc3": null,
+              "masterkapen": "10"
             }
           },
           {
             "rank": 3,
             "firstName": "Maisam",
             "lastName": "AQEILI",
-            "points": "5.76",
+            "points": "9.36",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Daniel",
+            "lastName": "WESTER",
+            "points": "8.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": "6",
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 5,
+            "firstName": "Kevin",
+            "lastName": "BRINK",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Kasper",
+            "lastName": "ROSQVIST",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: BRINK Kevin (2:a) → CHERIF Abdrahman (1:a)."
+          },
+          {
+            "rank": 7,
+            "firstName": "Aleksander",
+            "lastName": "RADULOVIC",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -3385,10 +4122,22 @@
       {
         "name": "W-46 kg",
         "categoryId": "se-senior-w-46",
-        "athleteCount": 5,
+        "athleteCount": 6,
         "rankings": [
           {
             "rank": 1,
+            "firstName": "Olivia",
+            "lastName": "NORDH",
+            "points": "16.6",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "1",
+              "sc3": "6",
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
             "firstName": "Nazaah",
             "lastName": "WALIULLAH",
             "points": "16",
@@ -3400,32 +4149,32 @@
             }
           },
           {
-            "rank": 2,
-            "firstName": "Olivia",
-            "lastName": "NORDH",
-            "points": "10.6",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "1",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 3,
             "firstName": "Invanov",
             "lastName": "FELIZA",
-            "points": "3.6",
+            "points": "5.76",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: WALIULLAH Nazaah (1:a)."
+              "masterkapen": "2.16"
+            }
           },
           {
             "rank": 4,
+            "firstName": "Olivia",
+            "lastName": "FRASER",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 5,
             "firstName": "Yevheniia",
             "lastName": "HABLOVSKA",
             "points": "3.6",
@@ -3437,7 +4186,7 @@
             }
           },
           {
-            "rank": 5,
+            "rank": 6,
             "firstName": "Dalia",
             "lastName": "HODZIC",
             "points": "2.16",
@@ -3453,42 +4202,42 @@
       {
         "name": "W-49 kg",
         "categoryId": "se-senior-w-49",
-        "athleteCount": 5,
+        "athleteCount": 6,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Emma",
             "lastName": "KELC HANSSON",
-            "points": "15.6",
+            "points": "21.6",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
-            "firstName": "Eva-Maria",
-            "lastName": "KANALGA",
-            "points": "12.16",
-            "results": {
-              "sc1": null,
-              "sc2": "10",
-              "sc3": "2.16",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Felicia",
             "lastName": "BILLQVIST",
-            "points": "9.6",
+            "points": "19.6",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Eva-Maria",
+            "lastName": "KANALGA",
+            "points": "15.76",
+            "results": {
+              "sc1": null,
+              "sc2": "10",
+              "sc3": "2.16",
+              "masterkapen": "3.6"
             }
           },
           {
@@ -3505,6 +4254,18 @@
           },
           {
             "rank": 5,
+            "firstName": "Vilja",
+            "lastName": "FRASER",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 6,
             "firstName": "Eleni",
             "lastName": "CHATZIMPAMPIKI",
             "points": "2.16",
@@ -3526,84 +4287,84 @@
             "rank": 1,
             "firstName": "Tea",
             "lastName": "LANDENBERG HOLST",
-            "points": "26",
+            "points": "36",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Lucy",
             "lastName": "HELL",
-            "points": "19.6",
+            "points": "25.6",
             "results": {
               "sc1": "3.6",
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Kamma",
             "lastName": "VON WOWERN",
-            "points": "9.6",
+            "points": "13.2",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
             "firstName": "Maja",
             "lastName": "VENDEL",
-            "points": "7.92",
+            "points": "11.52",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
             "firstName": "Malva",
             "lastName": "TAPPER LILJEGREN",
-            "points": "7.2",
+            "points": "9.36",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 6,
             "firstName": "Ellis",
             "lastName": "JANSSON",
-            "points": "5.76",
+            "points": "7.92",
             "results": {
               "sc1": "3.6",
               "sc2": "2.16",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 7,
             "firstName": "Ella",
             "lastName": "THUFVESSON",
-            "points": "4.32",
+            "points": "6.48",
             "results": {
               "sc1": "2.16",
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
@@ -3629,40 +4390,52 @@
             "rank": 1,
             "firstName": "Alice",
             "lastName": "BULOW",
-            "points": "30",
+            "points": "40",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Emilia",
             "lastName": "MILLBERG",
-            "points": "18",
+            "points": "24",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
             "firstName": "Nathalie",
             "lastName": "LY",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 4,
+            "firstName": "Emilia",
+            "lastName": "PETTERSEN",
+            "points": "9.36",
+            "results": {
+              "sc1": null,
+              "sc2": "2.16",
+              "sc3": "3.6",
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 5,
             "firstName": "Tilda",
             "lastName": "KVAM",
             "points": "7.2",
@@ -3670,18 +4443,6 @@
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 5,
-            "firstName": "Emilia",
-            "lastName": "PETTERSEN",
-            "points": "5.76",
-            "results": {
-              "sc1": null,
-              "sc2": "2.16",
-              "sc3": "3.6",
               "masterkapen": null
             }
           },
@@ -3696,7 +4457,7 @@
               "sc3": "2.16",
               "masterkapen": null
             },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+            "tiebreakNote": "Bästa placering i Svenska Cupen 3."
           },
           {
             "rank": 7,
@@ -3728,86 +4489,85 @@
       {
         "name": "W-62 kg",
         "categoryId": "se-senior-w-62",
-        "athleteCount": 9,
+        "athleteCount": 11,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Isabella",
             "lastName": "EK",
-            "points": "26",
+            "points": "32",
             "results": {
               "sc1": "10",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 2,
-            "firstName": "Sofie",
-            "lastName": "ÅKESSON STÅNDIG",
-            "points": "19.6",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "10",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Tindra",
             "lastName": "ANDERSSON",
-            "points": "13.2",
+            "points": "23.2",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Sofie",
+            "lastName": "ÅKESSON STÅNDIG",
+            "points": "21.76",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "10",
+              "sc3": "6",
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 4,
             "firstName": "Izabella",
             "lastName": "KALLSTRAND",
-            "points": "10.8",
+            "points": "14.4",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
-            "firstName": "Matilda",
-            "lastName": "MAREE",
-            "points": "6.48",
+            "firstName": "Meja",
+            "lastName": "SVENSSON",
+            "points": "8.64",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "2.16"
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: ÅKESSON STÅNDIG Sofie (2:a) → EK Isabella (1:a)."
+            "tiebreakNote": "Starkare motstånd, förlustkedja: ANDERSSON Tindra (1:a)."
           },
           {
             "rank": 6,
-            "firstName": "Maya",
-            "lastName": "LÖFKVIST",
-            "points": "6.48",
+            "firstName": "Matilda",
+            "lastName": "MAREE",
+            "points": "8.64",
             "results": {
               "sc1": "2.16",
               "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: KALLSTRAND Izabella (3:e) → EK Isabella (1:a)."
+              "masterkapen": "2.16"
+            }
           },
           {
             "rank": 7,
-            "firstName": "Meja",
-            "lastName": "SVENSSON",
+            "firstName": "Maya",
+            "lastName": "LÖFKVIST",
             "points": "6.48",
             "results": {
               "sc1": "2.16",
@@ -3820,25 +4580,48 @@
             "rank": 8,
             "firstName": "Tilda",
             "lastName": "KVAM",
-            "points": "2.16",
+            "points": "5.76",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "masterkapen": "3.6"
+            }
           },
           {
             "rank": 9,
             "firstName": "Yasna",
             "lastName": "RAZAGHI",
-            "points": "2.16",
+            "points": "3.67",
             "results": {
               "sc1": null,
               "sc2": "2.16",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "1.51"
+            }
+          },
+          {
+            "rank": 10,
+            "firstName": "Melissa",
+            "lastName": "TAIROVSKA",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
+          },
+          {
+            "rank": 11,
+            "firstName": "Hilli",
+            "lastName": "IZABELLE",
+            "points": "1.51",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "1.51"
             }
           }
         ]
@@ -3846,47 +4629,58 @@
       {
         "name": "W-67 kg",
         "categoryId": "se-senior-w-67",
-        "athleteCount": 4,
+        "athleteCount": 5,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Marija",
             "lastName": "AHLBIN",
-            "points": "22",
+            "points": "25.6",
             "results": {
               "sc1": "6",
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
             "firstName": "Nora",
             "lastName": "HÖGFELDT",
-            "points": "13.2",
+            "points": "23.2",
             "results": {
               "sc1": "3.6",
               "sc2": "3.6",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 3,
             "firstName": "Shirin",
             "lastName": "ALBADRI",
-            "points": "3.6",
+            "points": "7.2",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: AHLBIN Marija (1:a)."
+              "masterkapen": "3.6"
+            }
           },
           {
             "rank": 4,
+            "firstName": "Ellinor",
+            "lastName": "MALMGREN GABRIELIN",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 5,
             "firstName": "Yasna",
             "lastName": "RAZAGHI",
             "points": "3.6",
@@ -3906,6 +4700,18 @@
         "rankings": [
           {
             "rank": 1,
+            "firstName": "Sophie",
+            "lastName": "NILSSON",
+            "points": "25.6",
+            "results": {
+              "sc1": "3.6",
+              "sc2": "6",
+              "sc3": "6",
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 2,
             "firstName": "Alva",
             "lastName": "CASPERSSON",
             "points": "16",
@@ -3917,51 +4723,39 @@
             }
           },
           {
-            "rank": 2,
-            "firstName": "Sophie",
-            "lastName": "NILSSON",
-            "points": "15.6",
-            "results": {
-              "sc1": "3.6",
-              "sc2": "6",
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
             "rank": 3,
             "firstName": "Saana",
-            "lastName": "NEUMAN",
-            "points": "7.2",
+            "lastName": "NEUMANN",
+            "points": "13.2",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 4,
             "firstName": "Robyn",
             "lastName": "WENGELIN",
-            "points": "3.6",
+            "points": "7.2",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
             "firstName": "Rebecka",
             "lastName": "WILHELMSSON",
-            "points": "2.16",
+            "points": "5.76",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           }
         ]
@@ -3969,32 +4763,31 @@
       {
         "name": "W+73 kg",
         "categoryId": "se-senior-w+73",
-        "athleteCount": 5,
+        "athleteCount": 8,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Dania",
             "lastName": "HAWASH",
-            "points": "26",
+            "points": "36",
             "results": {
               "sc1": "10",
               "sc2": "10",
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Macarena",
             "lastName": "LADHOLM",
-            "points": "9.6",
+            "points": "15.6",
             "results": {
               "sc1": "6",
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "masterkapen": "6"
+            }
           },
           {
             "rank": 3,
@@ -4024,12 +4817,49 @@
             "rank": 5,
             "firstName": "Izabelle",
             "lastName": "SAGER",
-            "points": "3.6",
+            "points": "7.2",
             "results": {
               "sc1": null,
               "sc2": "3.6",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Sparnita",
+            "lastName": "TOUMA",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 7,
+            "firstName": "Latifa",
+            "lastName": "HAIDARZADAH",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: TOUMA Sparnita (3:e) → HAWASH Dania (1:a)."
+          },
+          {
+            "rank": 8,
+            "firstName": "Tove",
+            "lastName": "CLASE HAGMAN",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -4039,13 +4869,44 @@
   "mastersRankings": {
     "name": "Masters Division",
     "ageGroup": "Masters",
-    "completedCompetitions": 3,
+    "completedCompetitions": 4,
     "totalCompetitions": 4,
     "categories": [
       {
+        "name": "M-58 kg",
+        "categoryId": "se-masters-m-58",
+        "athleteCount": 2,
+        "rankings": [
+          {
+            "rank": 1,
+            "firstName": "Christoffer Chul",
+            "lastName": "HEDENBJÖRK",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Qasim",
+            "lastName": "RASULI",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          }
+        ]
+      },
+      {
         "name": "M-68 kg",
         "categoryId": "se-masters-m-68",
-        "athleteCount": 4,
+        "athleteCount": 5,
         "rankings": [
           {
             "rank": 1,
@@ -4061,6 +4922,18 @@
           },
           {
             "rank": 2,
+            "firstName": "Gabi",
+            "lastName": "KABRIAL",
+            "points": "9.6",
+            "results": {
+              "sc1": "3.6",
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 3,
             "firstName": "Fredrik",
             "lastName": "NYBERG",
             "points": "9.36",
@@ -4072,27 +4945,27 @@
             }
           },
           {
-            "rank": 3,
+            "rank": 4,
             "firstName": "Lindberg",
             "lastName": "DICK",
-            "points": "4.32",
+            "points": "7.92",
             "results": {
               "sc1": null,
               "sc2": "2.16",
               "sc3": "2.16",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
-            "rank": 4,
-            "firstName": "Gabi",
-            "lastName": "KABRIAL",
-            "points": "3.6",
+            "rank": 5,
+            "firstName": "Jacki",
+            "lastName": "ZHENG",
+            "points": "2.16",
             "results": {
-              "sc1": "3.6",
+              "sc1": null,
               "sc2": null,
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -4100,7 +4973,7 @@
       {
         "name": "M-80 kg",
         "categoryId": "se-masters-m-80",
-        "athleteCount": 7,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
@@ -4116,28 +4989,27 @@
           },
           {
             "rank": 2,
-            "firstName": "Bartek",
-            "lastName": "MÅRTENSSON",
-            "points": "9.6",
-            "results": {
-              "sc1": "3.6",
-              "sc2": null,
-              "sc3": "6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 3,
             "firstName": "Jerry",
             "lastName": "KARLSSON",
-            "points": "6",
+            "points": "16",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": null,
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i Svenska Cupen 2."
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Bartek",
+            "lastName": "MÅRTENSSON",
+            "points": "15.6",
+            "results": {
+              "sc1": "3.6",
+              "sc2": null,
+              "sc3": "6",
+              "masterkapen": "6"
+            }
           },
           {
             "rank": 4,
@@ -4165,6 +5037,31 @@
           },
           {
             "rank": 6,
+            "firstName": "Alex",
+            "lastName": "WENGELIN",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Starkare motstånd, förlustkedja: KARLSSON Jerry (1:a)."
+          },
+          {
+            "rank": 7,
+            "firstName": "Seth",
+            "lastName": "SMITH",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 8,
             "firstName": "Jimmy",
             "lastName": "ANDERSSON",
             "points": "3.6",
@@ -4174,10 +5071,10 @@
               "sc3": "3.6",
               "masterkapen": null
             },
-            "tiebreakNote": "Starkare motstånd, förlustkedja: ERIKSSON Tobias (1:a)."
+            "tiebreakNote": "Starkare motstånd (Svenska Cupen 3), förlustkedja: ERIKSSON Tobias (1:a)."
           },
           {
-            "rank": 7,
+            "rank": 9,
             "firstName": "Kent",
             "lastName": "SANDQVIST",
             "points": "3.6",
@@ -4193,71 +5090,95 @@
       {
         "name": "M+80 kg",
         "categoryId": "se-masters-m+80",
-        "athleteCount": 6,
+        "athleteCount": 9,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Marcus",
             "lastName": "RIBBING",
-            "points": "20",
+            "points": "30",
             "results": {
               "sc1": "10",
               "sc2": null,
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "10"
             }
           },
           {
             "rank": 2,
             "firstName": "Andreas",
             "lastName": "WESTLUND",
-            "points": "8.2",
+            "points": "10.36",
             "results": {
               "sc1": "3.6",
               "sc2": "1",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 3,
             "firstName": "Michael",
             "lastName": "HUME-GREN",
-            "points": "8.16",
+            "points": "10.32",
             "results": {
               "sc1": "2.16",
               "sc2": null,
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "2.16"
             }
           },
           {
             "rank": 4,
             "firstName": "Johan",
             "lastName": "LENANDER",
-            "points": "6",
+            "points": "9.6",
             "results": {
               "sc1": "6",
               "sc2": null,
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 5,
-            "firstName": "Tragardh",
-            "lastName": "JOAKIM",
-            "points": "3.6",
+            "firstName": "Andreas",
+            "lastName": "MÖLLER",
+            "points": "6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 6,
+            "firstName": "Joakim",
+            "lastName": "TRAGARDH",
+            "points": "5.76",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "3.6",
-              "masterkapen": null
-            },
-            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Cupen 3)."
+              "masterkapen": "2.16"
+            }
           },
           {
-            "rank": 6,
+            "rank": 7,
+            "firstName": "Martin",
+            "lastName": "JANSON",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            },
+            "tiebreakNote": "Bästa placering i senaste tävlingen (Svenska Mästerskapen)."
+          },
+          {
+            "rank": 8,
             "firstName": "Valon",
             "lastName": "ISLAMAJ",
             "points": "3.6",
@@ -4267,24 +5188,60 @@
               "sc3": null,
               "masterkapen": null
             }
+          },
+          {
+            "rank": 9,
+            "firstName": "Ahmad",
+            "lastName": "ABU HAWASH",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
+            }
           }
         ]
       },
       {
         "name": "F-57 kg",
         "categoryId": "se-masters-f-57",
-        "athleteCount": 1,
+        "athleteCount": 3,
         "rankings": [
           {
             "rank": 1,
             "firstName": "Angelica",
             "lastName": "NOREN",
-            "points": "2",
+            "points": "8",
             "results": {
               "sc1": "1",
               "sc2": "1",
               "sc3": null,
-              "masterkapen": null
+              "masterkapen": "6"
+            }
+          },
+          {
+            "rank": 2,
+            "firstName": "Dildora",
+            "lastName": "KURBANOVA",
+            "points": "3.6",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "3.6"
+            }
+          },
+          {
+            "rank": 3,
+            "firstName": "Raghda",
+            "lastName": "MAKKI",
+            "points": "2.16",
+            "results": {
+              "sc1": null,
+              "sc2": null,
+              "sc3": null,
+              "masterkapen": "2.16"
             }
           }
         ]
@@ -4298,48 +5255,48 @@
             "rank": 1,
             "firstName": "Aicha",
             "lastName": "YOUSRI",
-            "points": "16",
+            "points": "19.6",
             "results": {
               "sc1": null,
               "sc2": "6",
               "sc3": "10",
-              "masterkapen": null
+              "masterkapen": "3.6"
             }
           },
           {
             "rank": 2,
             "firstName": "Nina",
             "lastName": "LINDEBERG",
-            "points": "13.2",
+            "points": "19.2",
             "results": {
               "sc1": "6",
               "sc2": "3.6",
               "sc3": "3.6",
-              "masterkapen": null
+              "masterkapen": "6"
             }
           },
           {
             "rank": 3,
-            "firstName": "Sofia",
-            "lastName": "FRANZEN",
-            "points": "7.2",
-            "results": {
-              "sc1": "3.6",
-              "sc2": null,
-              "sc3": "3.6",
-              "masterkapen": null
-            }
-          },
-          {
-            "rank": 4,
             "firstName": "Maria",
             "lastName": "FILI",
-            "points": "6",
+            "points": "16",
             "results": {
               "sc1": null,
               "sc2": null,
               "sc3": "6",
-              "masterkapen": null
+              "masterkapen": "10"
+            }
+          },
+          {
+            "rank": 4,
+            "firstName": "Sofia",
+            "lastName": "FRANZEN",
+            "points": "10.8",
+            "results": {
+              "sc1": "3.6",
+              "sc2": null,
+              "sc3": "3.6",
+              "masterkapen": "3.6"
             }
           }
         ]

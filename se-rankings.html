@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Swedish Taekwondo Rankings - TKD Hub</title>
-  <meta name="description" content="Svenska Cupen ranking for Swedish Taekwondo: cadets, juniors, seniors and masters. Search athletes and weight categories.">
+  <meta name="description" content="Svenska Cupen ranking for Swedish Taekwondo after SC1, SC2, SC3 and Svenska Mästerskapen: cadets, juniors, seniors and masters. Search athletes and weight categories.">
   <meta name="keywords" content="taekwondo, sweden, svenska cupen, ranking, rankinglista, kadetter, juniorer, seniorer, masters, TKD Hub">
   <link rel="canonical" href="https://tkdhub.app/se-rankings">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Swedish Taekwondo Rankings - TKD Hub">
-  <meta property="og:description" content="Svenska Cupen ranking for cadets, juniors, seniors and masters. Search athletes and weight categories.">
+  <meta property="og:description" content="Svenska Cupen ranking after SC1, SC2, SC3 and Svenska Mästerskapen for cadets, juniors, seniors and masters. Search athletes and weight categories.">
   <meta property="og:image" content="https://tkdhub.app/assets/cover.png">
   <meta property="og:url" content="https://tkdhub.app/se-rankings">
   <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Swedish Taekwondo Rankings - TKD Hub">
-  <meta name="twitter:description" content="Svenska Cupen ranking for cadets, juniors, seniors and masters. Search athletes and weight categories.">
+  <meta name="twitter:description" content="Svenska Cupen ranking after SC1, SC2, SC3 and Svenska Mästerskapen for cadets, juniors, seniors and masters. Search athletes and weight categories.">
   <meta name="twitter:image" content="https://tkdhub.app/assets/cover.png">
 
   <meta name="theme-color" content="#776ECA">
@@ -1321,7 +1321,9 @@
     const progress = data[DIVISION_KEYS.find((k) => data[k])];
     els.heroMeta.innerHTML = `
       <span>Season <strong>${data.season}</strong></span>
-      <span><strong>${progress.completedCompetitions} of ${progress.totalCompetitions}</strong> competitions completed</span>
+      <span>${progress.completedCompetitions >= progress.totalCompetitions
+        ? `All <strong>${progress.totalCompetitions}</strong> competitions completed`
+        : `<strong>${progress.completedCompetitions} of ${progress.totalCompetitions}</strong> competitions completed`}</span>
       <span><strong>${categories.length}</strong> categories &middot; <strong>${athleteTotal}</strong> athletes</span>
       <span>Updated <strong>${formatDate(data.updatedAt)}</strong></span>`;
     document.getElementById('source-season').textContent = data.season;
