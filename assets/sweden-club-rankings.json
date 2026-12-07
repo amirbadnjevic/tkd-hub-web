@@ -1,0 +1,1391 @@
+{
+  "name": "Svenska Cupen Club Ranking 2026",
+  "season": 2026,
+  "updatedAt": "2026-12-07",
+  "scoring": "Gold 120 · Silver 50 · Bronze 20 · +1 per competitor · +1 per win · gold without opponent 0",
+  "aliases": {
+    "Baekdusan TKD": "Örestad Baekdusan Taekwondo"
+  },
+  "competitions": [
+    {
+      "id": "sc1",
+      "name": "Svenska Cupen 1",
+      "date": "2026-09-27",
+      "results": [
+        {
+          "club": "Staffanstorps TKD För.",
+          "score": 899,
+          "gold": 5,
+          "silver": 3,
+          "bronze": 6,
+          "competitors": 17
+        },
+        {
+          "club": "AKA - Alami Kampsport Akademi",
+          "score": 718,
+          "gold": 5,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 7
+        },
+        {
+          "club": "Toigye Taekwondo Club",
+          "score": 654,
+          "gold": 4,
+          "silver": 1,
+          "bronze": 5,
+          "competitors": 13
+        },
+        {
+          "club": "Stockholm Taekwondo Club",
+          "score": 613,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 4,
+          "competitors": 15
+        },
+        {
+          "club": "Skellefteå TKD Klubb",
+          "score": 581,
+          "gold": 4,
+          "silver": 0,
+          "bronze": 4,
+          "competitors": 10
+        },
+        {
+          "club": "Malmö Taekwondo",
+          "score": 561,
+          "gold": 3,
+          "silver": 2,
+          "bronze": 4,
+          "competitors": 11
+        },
+        {
+          "club": "Baekdusan TKD",
+          "score": 548,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Aktivitetshuset Taekwondo Linköping",
+          "score": 494,
+          "gold": 3,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Östermalms Hapk. & TKD",
+          "score": 462,
+          "gold": 3,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 6
+        },
+        {
+          "club": "Hallasan TKD Klubb",
+          "score": 455,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 5,
+          "competitors": 9
+        },
+        {
+          "club": "Chae Taekwondo Sweden",
+          "score": 438,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 4,
+          "competitors": 10
+        },
+        {
+          "club": "Chirisan WTF TKD Klubb",
+          "score": 392,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 2,
+          "competitors": 7
+        },
+        {
+          "club": "Kem-Joh HKD TKD",
+          "score": 373,
+          "gold": 1,
+          "silver": 4,
+          "bronze": 2,
+          "competitors": 9
+        },
+        {
+          "club": "Lidköpings Kampsport IF",
+          "score": 364,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 3,
+          "competitors": 9
+        },
+        {
+          "club": "Tian Dao Kampsports Förening",
+          "score": 344,
+          "gold": 1,
+          "silver": 3,
+          "bronze": 3,
+          "competitors": 9
+        },
+        {
+          "club": "Kim Taekwondo",
+          "score": 322,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Helsingborgs Kampsportklubb",
+          "score": 303,
+          "gold": 1,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Viper Taekwondo",
+          "score": 249,
+          "gold": 1,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 5
+        },
+        {
+          "club": "Växjö TKD Klubb",
+          "score": 246,
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 3
+        },
+        {
+          "club": "JÖNKÖPINGS KAMPSPORTKLUBB",
+          "score": 224,
+          "gold": 1,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 3
+        },
+        {
+          "club": "Marks Taekwondo",
+          "score": 217,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 5
+        },
+        {
+          "club": "Team One Taekwondo",
+          "score": 198,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "Höllvikens TKD O Självförsv.",
+          "score": 175,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Kumgang Trollhättan",
+          "score": 166,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 3,
+          "competitors": 5
+        },
+        {
+          "club": "Tor TKD Klubb",
+          "score": 145,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "High Five Taekwondo",
+          "score": 145,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "Ume Taekwondoförening",
+          "score": 127,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 5
+        },
+        {
+          "club": "Åstorp Taekwondo",
+          "score": 123,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 1
+        },
+        {
+          "club": "Champion Taekwondo Klubb Linkoping",
+          "score": 115,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 3,
+          "competitors": 4
+        },
+        {
+          "club": "Nacka Taekwondo IF",
+          "score": 105,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Kamza Taekwondo",
+          "score": 105,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Västerås Taekwondoklubb",
+          "score": 104,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 3
+        },
+        {
+          "club": "WTF Lejon TKD",
+          "score": 94,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 3
+        },
+        {
+          "club": "Nordic TKD",
+          "score": 64,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 3,
+          "competitors": 4
+        },
+        {
+          "club": "Lomma TKD Klubb",
+          "score": 52,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "UJU Taekwondo",
+          "score": 51,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 1
+        },
+        {
+          "club": "Team East TKD Klubb Kalmar",
+          "score": 46,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 5
+        },
+        {
+          "club": "Eskilstuna TKD Klubb",
+          "score": 25,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 5
+        },
+        {
+          "club": "Kristianstad Taekwondo",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Svedala Taekwondo Akademi IF",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        }
+      ]
+    },
+    {
+      "id": "sc2",
+      "name": "Svenska Cupen 2",
+      "date": "2026-10-17",
+      "results": [
+        {
+          "club": "Staffanstorps TKD För.",
+          "score": 961,
+          "gold": 5,
+          "silver": 5,
+          "bronze": 4,
+          "competitors": 17
+        },
+        {
+          "club": "AKA - Alami Kampsport Akademi",
+          "score": 815,
+          "gold": 6,
+          "silver": 3,
+          "bronze": 2,
+          "competitors": 12
+        },
+        {
+          "club": "Örestad Baekdusan Taekwondo",
+          "score": 650,
+          "gold": 4,
+          "silver": 3,
+          "bronze": 0,
+          "competitors": 7
+        },
+        {
+          "club": "Skellefteå TKD Klubb",
+          "score": 602,
+          "gold": 4,
+          "silver": 4,
+          "bronze": 1,
+          "competitors": 11
+        },
+        {
+          "club": "Toigye Taekwondo Club",
+          "score": 602,
+          "gold": 4,
+          "silver": 2,
+          "bronze": 6,
+          "competitors": 14
+        },
+        {
+          "club": "Malmö Taekwondo",
+          "score": 563,
+          "gold": 5,
+          "silver": 2,
+          "bronze": 4,
+          "competitors": 15
+        },
+        {
+          "club": "Helsingborgs Kampsportklubb",
+          "score": 516,
+          "gold": 5,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Stockholm Taekwondo Club",
+          "score": 515,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 5,
+          "competitors": 17
+        },
+        {
+          "club": "Hallasan TKD Klubb",
+          "score": 494,
+          "gold": 3,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Östermalms Hapk. & TKD",
+          "score": 487,
+          "gold": 2,
+          "silver": 3,
+          "bronze": 4,
+          "competitors": 9
+        },
+        {
+          "club": "Chae Taekwondo Sweden",
+          "score": 459,
+          "gold": 3,
+          "silver": 2,
+          "bronze": 5,
+          "competitors": 12
+        },
+        {
+          "club": "Chirisan WTF TKD Klubb",
+          "score": 433,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 4,
+          "competitors": 8
+        },
+        {
+          "club": "Lidköpings Kampsport IF",
+          "score": 427,
+          "gold": 2,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 8
+        },
+        {
+          "club": "Team One Taekwondo",
+          "score": 422,
+          "gold": 3,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 4
+        },
+        {
+          "club": "Aktivitetshuset Taekwondo Linköping",
+          "score": 370,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 5
+        },
+        {
+          "club": "Tian Dao Kampsports Förening",
+          "score": 362,
+          "gold": 1,
+          "silver": 3,
+          "bronze": 4,
+          "competitors": 10
+        },
+        {
+          "club": "Kim Taekwondo",
+          "score": 342,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 6
+        },
+        {
+          "club": "WTF Lejon TKD",
+          "score": 218,
+          "gold": 3,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 7
+        },
+        {
+          "club": "Champion Taekwondo Klubb Linkoping",
+          "score": 216,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 5
+        },
+        {
+          "club": "Kem-Joh HKD TKD",
+          "score": 198,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 5
+        },
+        {
+          "club": "Marks Taekwondo",
+          "score": 148,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 2,
+          "competitors": 5
+        },
+        {
+          "club": "Tor TKD Klubb",
+          "score": 145,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "High Five Taekwondo",
+          "score": 125,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 3
+        },
+        {
+          "club": "Linköpings Taekwondo Klubb",
+          "score": 124,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Kumgang Trollhättan",
+          "score": 124,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "JÖNKÖPINGS KAMPSPORTKLUBB",
+          "score": 104,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 3
+        },
+        {
+          "club": "Viper Taekwondo",
+          "score": 95,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 3
+        },
+        {
+          "club": "Nacka Taekwondo IF",
+          "score": 74,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Nordic TKD",
+          "score": 74,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "Växjö TKD Klubb",
+          "score": 72,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Eskilstuna TKD Klubb",
+          "score": 43,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 3
+        },
+        {
+          "club": "Åstorp Taekwondo",
+          "score": 42,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 2
+        },
+        {
+          "club": "Team East TKD Klubb Kalmar",
+          "score": 24,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "Kristianstad Taekwondo",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Haga TKD Klubb",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "Kamza Taekwondo",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "Svedala Taekwondo Akademi IF",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        }
+      ]
+    },
+    {
+      "id": "sc3",
+      "name": "Svenska Cupen 3",
+      "date": "2026-11-07",
+      "results": [
+        {
+          "club": "Staffanstorps TKD För.",
+          "score": 978,
+          "gold": 6,
+          "silver": 3,
+          "bronze": 4,
+          "competitors": 15
+        },
+        {
+          "club": "AKA - Alami Kampsport Akademi",
+          "score": 897,
+          "gold": 6,
+          "silver": 5,
+          "bronze": 1,
+          "competitors": 13
+        },
+        {
+          "club": "Stockholm Taekwondo Club",
+          "score": 693,
+          "gold": 4,
+          "silver": 2,
+          "bronze": 4,
+          "competitors": 17
+        },
+        {
+          "club": "Örestad Baekdusan Taekwondo",
+          "score": 620,
+          "gold": 4,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Chae Taekwondo Sweden",
+          "score": 612,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 4,
+          "competitors": 12
+        },
+        {
+          "club": "Skellefteå TKD Klubb",
+          "score": 568,
+          "gold": 4,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 9
+        },
+        {
+          "club": "Chirisan WTF TKD Klubb",
+          "score": 546,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Kim Taekwondo",
+          "score": 514,
+          "gold": 4,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Östermalms Hapk. & TKD",
+          "score": 509,
+          "gold": 4,
+          "silver": 1,
+          "bronze": 4,
+          "competitors": 9
+        },
+        {
+          "club": "Malmö Taekwondo",
+          "score": 428,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 6,
+          "competitors": 11
+        },
+        {
+          "club": "Viper Taekwondo",
+          "score": 422,
+          "gold": 2,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Kem-Joh HKD TKD",
+          "score": 374,
+          "gold": 1,
+          "silver": 4,
+          "bronze": 2,
+          "competitors": 9
+        },
+        {
+          "club": "Toigye Taekwondo Club",
+          "score": 370,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 9,
+          "competitors": 13
+        },
+        {
+          "club": "Växjö TKD Klubb",
+          "score": 351,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 4
+        },
+        {
+          "club": "Hallasan TKD Klubb",
+          "score": 304,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Marks Taekwondo",
+          "score": 301,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 6
+        },
+        {
+          "club": "Team One Taekwondo",
+          "score": 300,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 4
+        },
+        {
+          "club": "Aktivitetshuset Taekwondo Linköping",
+          "score": 289,
+          "gold": 1,
+          "silver": 2,
+          "bronze": 3,
+          "competitors": 6
+        },
+        {
+          "club": "Tian Dao Kampsports Förening",
+          "score": 283,
+          "gold": 0,
+          "silver": 3,
+          "bronze": 6,
+          "competitors": 10
+        },
+        {
+          "club": "Kumgang Trollhättan",
+          "score": 282,
+          "gold": 0,
+          "silver": 5,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "WTF Lejon TKD",
+          "score": 246,
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 4
+        },
+        {
+          "club": "Helsingborgs Kampsportklubb",
+          "score": 189,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 3,
+          "competitors": 6
+        },
+        {
+          "club": "Nacka Taekwondo IF",
+          "score": 176,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Vimmerby Kampsport",
+          "score": 145,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Team East TKD Klubb Kalmar",
+          "score": 140,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 4,
+          "competitors": 5
+        },
+        {
+          "club": "Champion Taekwondo Klubb Linkoping",
+          "score": 136,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 4,
+          "competitors": 5
+        },
+        {
+          "club": "Tor TKD Klubb",
+          "score": 128,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 7
+        },
+        {
+          "club": "Kamza Taekwondo",
+          "score": 124,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 1
+        },
+        {
+          "club": "Höllvikens TKD O Självförsv.",
+          "score": 123,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 1
+        },
+        {
+          "club": "Ume Taekwondoförening",
+          "score": 106,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 5
+        },
+        {
+          "club": "Täby TKD",
+          "score": 94,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 3
+        },
+        {
+          "club": "Västerås Taekwondoklubb",
+          "score": 74,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "Nordic TKD",
+          "score": 73,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Linköpings Taekwondo Klubb",
+          "score": 72,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Lidköpings Kampsport IF",
+          "score": 72,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "JÖNKÖPINGS KAMPSPORTKLUBB",
+          "score": 54,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 4
+        },
+        {
+          "club": "Haga TKD Klubb",
+          "score": 54,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Eskilstuna TKD Klubb",
+          "score": 47,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 6
+        },
+        {
+          "club": "Kristianstad Taekwondo",
+          "score": 42,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 2
+        },
+        {
+          "club": "Stockholms Södra Hapkido Taekwondo",
+          "score": 42,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 2
+        },
+        {
+          "club": "High Five Taekwondo",
+          "score": 23,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "Kfum Taekwondo Staffanstorp",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "Höörs Traning Factory IF",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "Borås TKD Center",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "UJU Taekwondo",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "Dubbelspark Taekwondo Klubb",
+          "score": 1,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 1
+        }
+      ]
+    },
+    {
+      "id": "masterkapen",
+      "name": "Svenska Masterkapen",
+      "date": "2026-12-05",
+      "results": [
+        {
+          "club": "AKA - Alami Kampsport Akademi",
+          "score": 1312,
+          "gold": 10,
+          "silver": 7,
+          "bronze": 4,
+          "competitors": 23
+        },
+        {
+          "club": "Staffanstorps TKD För.",
+          "score": 1188,
+          "gold": 7,
+          "silver": 5,
+          "bronze": 3,
+          "competitors": 19
+        },
+        {
+          "club": "Östermalms Hapk. & TKD",
+          "score": 979,
+          "gold": 6,
+          "silver": 1,
+          "bronze": 9,
+          "competitors": 18
+        },
+        {
+          "club": "Chae Taekwondo Sweden",
+          "score": 876,
+          "gold": 5,
+          "silver": 2,
+          "bronze": 7,
+          "competitors": 17
+        },
+        {
+          "club": "Tian Dao Kampsports Förening",
+          "score": 791,
+          "gold": 4,
+          "silver": 2,
+          "bronze": 9,
+          "competitors": 19
+        },
+        {
+          "club": "Malmö Taekwondo",
+          "score": 743,
+          "gold": 4,
+          "silver": 3,
+          "bronze": 4,
+          "competitors": 15
+        },
+        {
+          "club": "Skellefteå TKD Klubb",
+          "score": 718,
+          "gold": 4,
+          "silver": 3,
+          "bronze": 3,
+          "competitors": 14
+        },
+        {
+          "club": "Stockholm Taekwondo Club",
+          "score": 637,
+          "gold": 1,
+          "silver": 7,
+          "bronze": 7,
+          "competitors": 17
+        },
+        {
+          "club": "Toigye Taekwondo Club",
+          "score": 575,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 2,
+          "competitors": 15
+        },
+        {
+          "club": "Kim Taekwondo",
+          "score": 567,
+          "gold": 4,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Örestad Baekdusan Taekwondo",
+          "score": 550,
+          "gold": 3,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 9
+        },
+        {
+          "club": "Kumgang Trollhättan",
+          "score": 530,
+          "gold": 3,
+          "silver": 1,
+          "bronze": 5,
+          "competitors": 10
+        },
+        {
+          "club": "Helsingborgs Kampsportklubb",
+          "score": 518,
+          "gold": 2,
+          "silver": 4,
+          "bronze": 3,
+          "competitors": 9
+        },
+        {
+          "club": "Aktivitetshuset Taekwondo Linköping",
+          "score": 517,
+          "gold": 3,
+          "silver": 2,
+          "bronze": 2,
+          "competitors": 7
+        },
+        {
+          "club": "WTF Lejon TKD",
+          "score": 433,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 4,
+          "competitors": 9
+        },
+        {
+          "club": "Hallasan TKD Klubb",
+          "score": 418,
+          "gold": 2,
+          "silver": 2,
+          "bronze": 3,
+          "competitors": 11
+        },
+        {
+          "club": "Marks Taekwondo",
+          "score": 344,
+          "gold": 1,
+          "silver": 3,
+          "bronze": 3,
+          "competitors": 8
+        },
+        {
+          "club": "Team One Taekwondo",
+          "score": 342,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 2,
+          "competitors": 5
+        },
+        {
+          "club": "Tor TKD Klubb",
+          "score": 321,
+          "gold": 2,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 7
+        },
+        {
+          "club": "Lidköpings Kampsport IF",
+          "score": 302,
+          "gold": 1,
+          "silver": 3,
+          "bronze": 1,
+          "competitors": 5
+        },
+        {
+          "club": "Chirisan WTF TKD Klubb",
+          "score": 293,
+          "gold": 1,
+          "silver": 2,
+          "bronze": 3,
+          "competitors": 6
+        },
+        {
+          "club": "Växjö TKD Klubb",
+          "score": 247,
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 4
+        },
+        {
+          "club": "Viper Taekwondo",
+          "score": 198,
+          "gold": 0,
+          "silver": 3,
+          "bronze": 2,
+          "competitors": 5
+        },
+        {
+          "club": "Kem-Joh HKD TKD",
+          "score": 196,
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 4
+        },
+        {
+          "club": "Täby TKD",
+          "score": 167,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 4
+        },
+        {
+          "club": "Dubbelspark Taekwondo Klubb",
+          "score": 166,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 3,
+          "competitors": 5
+        },
+        {
+          "club": "Team East TKD Klubb Kalmar",
+          "score": 150,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 2,
+          "competitors": 6
+        },
+        {
+          "club": "Höllvikens TKD O Självförsv.",
+          "score": 146,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Haga TKD Klubb",
+          "score": 146,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "JÖNKÖPINGS KAMPSPORTKLUBB",
+          "score": 125,
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 3
+        },
+        {
+          "club": "Västerås Taekwondoklubb",
+          "score": 125,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 1,
+          "competitors": 3
+        },
+        {
+          "club": "High Five Taekwondo",
+          "score": 124,
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Ume Taekwondoförening",
+          "score": 120,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 3,
+          "competitors": 9
+        },
+        {
+          "club": "Bouddha Taekwondo Helsingborg",
+          "score": 119,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 3,
+          "competitors": 8
+        },
+        {
+          "club": "Örnsköldsvik Kampsportsförening",
+          "score": 108,
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0,
+          "competitors": 6
+        },
+        {
+          "club": "Eskilstuna TKD Klubb",
+          "score": 79,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1,
+          "competitors": 6
+        },
+        {
+          "club": "Champion Taekwondo Klubb Linkoping",
+          "score": 67,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 3,
+          "competitors": 6
+        },
+        {
+          "club": "AVAN TKD",
+          "score": 53,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Linköpings Taekwondo Klubb",
+          "score": 53,
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0,
+          "competitors": 2
+        },
+        {
+          "club": "Kristianstad Taekwondo",
+          "score": 44,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 2
+        },
+        {
+          "club": "Stockholms Södra Hapkido Taekwondo",
+          "score": 42,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2,
+          "competitors": 2
+        },
+        {
+          "club": "Lomma TKD Klubb",
+          "score": 25,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 4
+        },
+        {
+          "club": "Nordic TKD",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Vimmerby Kampsport",
+          "score": 22,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 2
+        },
+        {
+          "club": "Höörs Traning Factory IF",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        },
+        {
+          "club": "UJU Taekwondo",
+          "score": 21,
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1,
+          "competitors": 1
+        }
+      ]
+    }
+  ]
+}

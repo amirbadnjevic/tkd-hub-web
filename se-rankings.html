@@ -460,6 +460,235 @@
 
     .legend { margin: 6px 4px 0; font-size: 0.8rem; color: var(--text-muted); }
 
+    /* ── View switch (Athletes / Clubs) ── */
+    .view-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      padding: 4px;
+      margin-bottom: 14px;
+      background: var(--section-alt);
+      border-radius: 14px;
+    }
+    .view-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      background: transparent;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .view-btn svg { width: 18px; height: 18px; }
+    .view-btn:hover { background: rgba(119, 110, 202, 0.1); }
+    .view-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 4px 12px rgba(119, 110, 202, 0.35);
+    }
+    body.view-clubs .filters { display: none; }
+
+    /* ── Club podium ── */
+    .podium-header { justify-content: center; text-align: center; margin-top: 36px; margin-bottom: 0; }
+    .podium-header + .podium { margin-top: 18px; }
+    .podium {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr;
+      align-items: end;
+      gap: 16px;
+      margin-top: 36px;
+    }
+    .podium-card {
+      position: relative;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 26px 18px 22px;
+      border-radius: 22px;
+      color: var(--dark-appbar);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .podium-card::before {
+      /* soft shine */
+      content: '';
+      position: absolute;
+      inset: -40% -20% auto;
+      height: 80%;
+      background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.55) 0%, transparent 65%);
+      z-index: -1;
+    }
+    .podium-card.p1 {
+      order: 2;
+      min-height: 400px;
+      padding-top: 34px;
+      padding-bottom: 30px;
+      background: linear-gradient(160deg, #FFE7A6 0%, #FAD582 45%, #E9B44C 100%);
+      border: 2px solid #E2A93B;
+      box-shadow: 0 22px 50px rgba(226, 169, 59, 0.45), 0 0 0 6px rgba(250, 213, 130, 0.25);
+    }
+    .podium-card.p2 {
+      order: 1;
+      min-height: 340px;
+      background: linear-gradient(160deg, #F7F8FC 0%, #DCDDE6 55%, #BFC1CF 100%);
+      border: 2px solid #B4B7C6;
+      box-shadow: 0 16px 36px rgba(120, 122, 145, 0.3);
+    }
+    .podium-card.p3 {
+      order: 3;
+      min-height: 290px;
+      background: linear-gradient(160deg, #F8DEC8 0%, #EBC2A0 55%, #D29B6E 100%);
+      border: 2px solid #C98C5C;
+      box-shadow: 0 16px 36px rgba(201, 140, 92, 0.32);
+    }
+    .podium-medal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--dark-appbar);
+      background: rgba(255, 255, 255, 0.7);
+      box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.9), 0 6px 14px rgba(45, 43, 66, 0.15);
+    }
+    .p1 .podium-medal { width: 72px; height: 72px; font-size: 2.1rem; }
+    .podium-place {
+      margin-top: 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.7;
+    }
+    .podium-club {
+      margin-top: 4px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+    .p1 .podium-club { font-size: 1.3rem; }
+    .podium-points {
+      margin-top: 10px;
+      font-family: 'Reggae One', cursive;
+      font-size: 2rem;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+    .p1 .podium-points { font-size: 2.7rem; }
+    .podium-points small {
+      display: block;
+      margin-top: 4px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.65;
+    }
+
+    /* ── Club table ── */
+    .clubs-table { margin-top: 28px; }
+    .club-name { font-weight: 600; color: var(--text-primary); white-space: normal; min-width: 180px; line-height: 1.35; }
+    .club-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2px 10px;
+      margin-top: 2px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .medal-count { display: inline-flex; align-items: center; gap: 4px; font-variant-numeric: tabular-nums; }
+    .medal-count::before {
+      content: '';
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      background: var(--c);
+      box-shadow: inset 0 0 0 1px rgba(45, 43, 66, 0.18);
+    }
+    .medal-count.g { --c: #F2C14E; }
+    .medal-count.s { --c: #C4C6D3; }
+    .medal-count.b { --c: #D9A273; }
+    .medal-total { font-weight: 600; color: var(--text-secondary); }
+    .comp-medals {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 0 6px;
+      margin-top: 1px;
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .comp-medals .medal-count { gap: 3px; }
+    .clubs-table td.num { vertical-align: top; }
+    .comp-medals .medal-count::before { width: 7px; height: 7px; }
+    tr.top-1 td { background: rgba(250, 213, 130, 0.32); }
+    tr.top-2 td { background: rgba(220, 221, 230, 0.45); }
+    tr.top-3 td { background: rgba(235, 194, 160, 0.3); }
+    tr.top-1 .club-name { font-size: 1.02rem; }
+    .club-note { margin: 10px 4px 0; font-size: 0.78rem; color: var(--text-muted); }
+    .scoring-note {
+      margin-top: 28px;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      color: var(--text-primary);
+      background: linear-gradient(135deg, #F1EEFF 0%, #E6E1FB 100%);
+      border: 1.5px solid var(--primary-light);
+      border-left: 6px solid var(--primary);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(119, 110, 202, 0.18);
+    }
+    .scoring-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary-deep);
+    }
+    .scoring-note .i {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: white;
+      background: var(--primary);
+    }
+    .scoring-rows { display: grid; gap: 6px; }
+    .scoring-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .scoring-row span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      font-size: 0.82rem;
+      background: rgba(255, 255, 255, 0.75);
+      border-radius: 100px;
+      white-space: nowrap;
+    }
+    .scoring-row strong { font-variant-numeric: tabular-nums; color: var(--primary-deep); }
+    .scoring-rows .dot { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(45, 43, 66, 0.18); }
+    .scoring-note + .clubs-table { margin-top: 12px; }
+
     .empty-state {
       text-align: center;
       padding: 64px 24px;
@@ -541,6 +770,37 @@
       .athlete .last { white-space: normal; overflow-wrap: anywhere; }
       td.total { font-size: 0.9rem; padding-left: 8px; }
       .tie { width: 15px; height: 15px; margin-left: 4px; font-size: 0.6rem; }
+      .view-switch { margin-bottom: 10px; border-radius: 12px; }
+      .view-btn { font-size: 0.88rem; padding: 8px 10px; }
+      /* Podium keeps its 2-1-3 steps on phones, just with compact content */
+      .podium { grid-template-columns: 1fr 1.12fr 1fr; gap: 6px; margin-top: 16px; }
+      .podium-header + .podium { margin-top: 14px; }
+      .podium-card { padding: 12px 6px 10px; border-radius: 14px; border-width: 1.5px; }
+      .podium-card.p1 { min-height: 240px; padding-top: 14px; box-shadow: 0 12px 28px rgba(226, 169, 59, 0.4), 0 0 0 3px rgba(250, 213, 130, 0.3); }
+      .podium-card.p2 { min-height: 205px; box-shadow: 0 8px 20px rgba(120, 122, 145, 0.25); }
+      .podium-card.p3 { min-height: 175px; box-shadow: 0 8px 20px rgba(201, 140, 92, 0.28); }
+      .podium-medal { width: 34px; height: 34px; font-size: 1rem; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.9), 0 4px 10px rgba(45, 43, 66, 0.15); }
+      .p1 .podium-medal { width: 44px; height: 44px; font-size: 1.3rem; }
+      .podium-place { display: none; }
+      .podium-club { margin-top: 8px; font-size: 0.76rem; line-height: 1.25; }
+      .p1 .podium-club { font-size: 0.86rem; }
+      .podium-points { margin-top: 6px; font-size: 1.2rem; }
+      .p1 .podium-points { font-size: 1.6rem; }
+      .podium-points small { margin-top: 2px; font-size: 0.58rem; letter-spacing: 0.06em; }
+            .club-name { min-width: 0; font-size: 0.8rem; -webkit-hyphens: auto; hyphens: auto; }
+      tr.top-1 .club-name { font-size: 0.86rem; }
+      .club-meta .medal-count { display: none; }
+      .clubs-table .tag { display: none; }
+      .clubs-table th.comp { padding-left: 2px; padding-right: 2px; }
+      .clubs-table td.num { font-size: 0.7rem; padding-left: 2px; padding-right: 2px; }
+      .clubs-table td.total { font-size: 0.8rem; padding-left: 4px; }
+      .comp-medals { flex-direction: column; align-items: flex-end; font-size: 0.6rem; line-height: 1.35; }
+      .comp-medals .medal-count::before { width: 6px; height: 6px; }
+      .scoring-note { padding: 9px 10px; }
+      .scoring-row { gap: 4px; }
+      .scoring-row span { font-size: 0.72rem; padding: 2px 8px; gap: 4px; }
+      .club-meta { font-size: 0.7rem; gap: 2px 7px; }
+      .clubs-table { margin-top: 20px; }
     }
     @media (max-width: 360px) {
       th { padding-left: 2px; padding-right: 2px; font-size: 0.6rem; letter-spacing: 0.02em; }
@@ -576,7 +836,7 @@
 <header class="hero">
   <div class="container">
     <h1>Svenska Cupen <em>Ranking</em></h1>
-    <p>The ranking for cadets, juniors, seniors and masters, in an easy-to-search view. Look up an athlete or a weight category.</p>
+    <p>The ranking for cadets, juniors, seniors and masters, in an easy-to-search view. Look up an athlete or a weight category, or get an overview of the club rankings.</p>
     <div class="hero-meta" id="hero-meta"></div>
     <div class="source-card">
       <img class="source-logo" src="/assets/stu-logo.png" alt="" width="301" height="400">
@@ -599,6 +859,16 @@
     <!-- ── Search & filters ── -->
     <div class="controls">
       <div class="search-card">
+        <div class="view-switch" role="tablist" aria-label="Ranking view">
+          <button type="button" class="view-btn" role="tab" data-view="athletes" aria-selected="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>
+            Athletes
+          </button>
+          <button type="button" class="view-btn" role="tab" data-view="clubs" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
+            Clubs
+          </button>
+        </div>
         <div class="search-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input type="search" id="search" placeholder="Search athlete or category, e.g. M-58" autocomplete="off" aria-label="Search athletes and categories">
@@ -649,9 +919,12 @@
   };
   const COMP_ABBR = { sc1: 'SC1', sc2: 'SC2', sc3: 'SC3', masterkapen: 'SM' };
 
-  const state = { query: '', division: 'all', gender: 'all' };
+  const state = { query: '', division: 'all', gender: 'all', view: 'athletes' };
   let data = null;
   let categories = [];
+  let clubData = null;
+  let clubsLoading = true;
+  let clubs = [];
 
   const els = {
     search: document.getElementById('search'),
@@ -793,7 +1066,154 @@
     </article>`;
   }
 
+  // ── Clubs ──
+  // Sum each club's team score over every competition. Ties share a rank (1, 2, 2, 4),
+  // ordered by golds, then silvers, then bronzes so the table stays stable.
+  function buildClubs() {
+    const byName = new Map();
+    clubData.competitions.forEach((comp) => {
+      comp.results.forEach((r) => {
+        const name = clubData.aliases?.[r.club] || r.club;
+        if (!byName.has(name)) {
+          byName.set(name, { name, key: fold(name), results: {}, total: 0, gold: 0, silver: 0, bronze: 0 });
+        }
+        const c = byName.get(name);
+        const cr = c.results[comp.id] || (c.results[comp.id] = { score: 0, gold: 0, silver: 0, bronze: 0 });
+        cr.score += r.score;
+        cr.gold += r.gold;
+        cr.silver += r.silver;
+        cr.bronze += r.bronze;
+        c.total += r.score;
+        c.gold += r.gold;
+        c.silver += r.silver;
+        c.bronze += r.bronze;
+      });
+    });
+    clubs = [...byName.values()].sort((a, b) => (
+      b.total - a.total || b.gold - a.gold || b.silver - a.silver || b.bronze - a.bronze || a.name.localeCompare(b.name, 'sv')
+    ));
+    clubs.forEach((c, i) => {
+      c.rank = i > 0 && clubs[i - 1].total === c.total ? clubs[i - 1].rank : i + 1;
+    });
+  }
+
+  const medalsHtml = (c) => (
+    `<span class="medal-count g" title="Gold">${c.gold}</span>`
+    + `<span class="medal-count s" title="Silver">${c.silver}</span>`
+    + `<span class="medal-count b" title="Bronze">${c.bronze}</span>`
+  );
+
+  function renderPodium() {
+    const top = clubs.slice(0, 3);
+    // Podium ranks are always 1-3 (a shared rank never exceeds the card's position)
+    const ordinal = (n) => `${['1st', '2nd', '3rd'][n - 1]} place`;
+    return `<div class="division-header podium-header">
+        <h2>Best Clubs in Sweden ${clubData.season}</h2>
+      </div>
+      <section class="podium" aria-label="Top 3 clubs">${top.map((c, i) => {
+      return `<article class="podium-card p${i + 1}">
+        <div class="podium-medal">${c.rank}</div>
+        <div class="podium-place">${ordinal(c.rank)}${top.some((o) => o !== c && o.rank === c.rank) ? ' (shared)' : ''}</div>
+        <h3 class="podium-club">${escapeHtml(c.name)}</h3>
+        <div class="podium-points">${c.total.toLocaleString('sv-SE')}<small>points</small></div>
+      </article>`;
+    }).join('')}</section>`;
+  }
+
+  function renderClubs() {
+    if (clubsLoading) {
+      els.summary.innerHTML = 'Loading club rankings&hellip;';
+      els.results.innerHTML = '';
+      return;
+    }
+    if (!clubData) {
+      els.summary.innerHTML = '';
+      els.results.innerHTML = `<div class="empty-state">
+        <div class="icon">&#x26A0;&#xFE0F;</div>
+        <h2>Couldn&rsquo;t load club rankings</h2>
+        <p>Please refresh the page and try again.</p>
+      </div>`;
+      return;
+    }
+    const terms = fold(state.query).split(/\s+/).filter(Boolean);
+    const rows = terms.length ? clubs.filter((c) => terms.every((t) => c.key.includes(t))) : clubs;
+
+    if (!rows.length) {
+      els.summary.innerHTML = '';
+      els.results.innerHTML = `<div class="empty-state">
+        <div class="icon">&#x1F50E;</div>
+        <h2>No clubs found</h2>
+        <p>Nothing matches &ldquo;${escapeHtml(state.query)}&rdquo;. Try part of a club name, e.g. &ldquo;Malmö&rdquo;.</p>
+      </div>`;
+      return;
+    }
+
+    els.summary.innerHTML = terms.length
+      ? `<strong>${rows.length}</strong> club${rows.length === 1 ? '' : 's'} found`
+      : `<strong>${clubs.length}</strong> clubs ranked on total team score across <strong>${clubData.competitions.length}</strong> competitions`;
+
+    const comps = clubData.competitions;
+    const head = comps.map((c) => (
+      `<th class="num comp" title="${escapeHtml(c.name)}">${COMP_ABBR[c.id] || escapeHtml(c.id)}</th>`
+    )).join('');
+    const body = rows.map((c) => {
+      const cells = comps.map((comp) => {
+        const v = c.results[comp.id];
+        if (v == null) return '<td class="num comp empty">&ndash;</td>';
+        const medals = [['g', 'Gold', v.gold], ['s', 'Silver', v.silver], ['b', 'Bronze', v.bronze]]
+          .filter(([, , n]) => n > 0)
+          .map(([k, label, n]) => `<span class="medal-count ${k}" title="${label}">${n}</span>`).join('');
+        return `<td class="num comp">${v.score.toLocaleString('sv-SE')}${medals ? `<div class="comp-medals">${medals}</div>` : ''}</td>`;
+      }).join('');
+      const top = c.rank <= 3 ? ` top-${c.rank}` : '';
+      const rankClass = c.rank <= 3 ? ` rank-${c.rank}` : '';
+      return `<tr class="${top.trim()}${terms.length ? ' match' : ''}">
+        <td><span class="rank${rankClass}">${c.rank}</span></td>
+        <td class="club-name" lang="sv">${highlight(c.name, terms)}
+          <div class="club-meta">${medalsHtml(c)}<span class="medal-total">${c.gold + c.silver + c.bronze} medals</span></div>
+        </td>
+        ${cells}
+        <td class="num total">${c.total.toLocaleString('sv-SE')}</td>
+      </tr>`;
+    }).join('');
+
+    els.results.innerHTML = `${terms.length ? '' : renderPodium()}
+      <div class="scoring-note" role="note">
+        <div class="scoring-title"><span class="i" aria-hidden="true">i</span>Points based on</div>
+        <div class="scoring-rows">
+          <div class="scoring-row">
+            <span><i class="dot" style="background:#F2C14E"></i>Gold <strong>120 pts</strong></span>
+            <span><i class="dot" style="background:#C4C6D3"></i>Silver <strong>50 pts</strong></span>
+            <span><i class="dot" style="background:#D9A273"></i>Bronze <strong>20 pts</strong></span>
+            <span>4th place (if not shared 3rd) <strong>0 pts</strong></span>
+          </div>
+          <div class="scoring-row">
+            <span>Participation <strong>1 pt</strong></span>
+            <span>Win <strong>1 pt</strong></span>
+            <span>Single (gold without opponent) <strong>0 pts</strong></span>
+          </div>
+        </div>
+      </div>
+      <article class="category clubs-table">
+        <div class="category-head">
+          <div class="category-title">
+            <h3>Club ranking ${clubData.season}</h3>
+            <span class="tag">All divisions</span>
+          </div>
+          <span class="category-count">${rows.length} club${rows.length === 1 ? '' : 's'}</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Club</th>${head}<th class="num">Total</th></tr></thead>
+            <tbody>${body}</tbody>
+          </table>
+        </div>
+      </article>
+      <p class="club-note">Team scores per competition from the official team trophy classifications.</p>`;
+  }
+
   function render() {
+    if (state.view === 'clubs') { renderClubs(); return; }
     const results = filter();
     const athleteMatches = results.reduce((n, r) => n + r.matches.size, 0);
 
@@ -849,9 +1269,10 @@
 
   function syncUrl() {
     const params = new URLSearchParams();
+    if (state.view === 'clubs') params.set('view', 'clubs');
     if (state.query) params.set('q', state.query);
-    if (state.division !== 'all') params.set('division', state.division.replace('Rankings', ''));
-    if (state.gender !== 'all') params.set('gender', state.gender);
+    if (state.view !== 'clubs' && state.division !== 'all') params.set('division', state.division.replace('Rankings', ''));
+    if (state.view !== 'clubs' && state.gender !== 'all') params.set('gender', state.gender);
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
   }
@@ -859,6 +1280,7 @@
   function readUrl() {
     const params = new URLSearchParams(location.search);
     state.query = params.get('q') || '';
+    if (params.get('view') === 'clubs') state.view = 'clubs';
     const division = `${params.get('division')}Rankings`;
     if (DIVISION_KEYS.includes(division)) state.division = division;
     if (['male', 'female'].includes(params.get('gender'))) state.gender = params.get('gender');
@@ -871,6 +1293,10 @@
 
   async function init() {
     readUrl();
+    // Club data is optional: the athlete view still works if it fails to load
+    const clubsReq = fetch('/assets/sweden-club-rankings.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
     try {
       const res = await fetch('/assets/sweden-rankings.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
@@ -898,7 +1324,7 @@
     document.getElementById('source-season').textContent = data.season;
     if (data.sourceUrl) document.getElementById('source-pdf').href = data.sourceUrl;
 
-    els.legend.textContent = data.competitions
+    const athleteLegend = data.competitions
       .map((c) => `${COMP_ABBR[c.id] || c.id} = ${c.name}`).join(' · ');
 
     const countFor = (key) => categories.filter((c) => c.division === key).length;
@@ -912,9 +1338,45 @@
       const tie = e.target.closest('.tie');
       if (tie) tie.closest('.athlete').classList.toggle('show-note');
     });
-    if (window.matchMedia('(max-width: 480px)').matches) {
-      els.search.placeholder = 'Search name or category';
-    }
+    const narrow = window.matchMedia('(max-width: 480px)').matches;
+    const viewBtns = document.querySelectorAll('.view-btn');
+    const applyView = () => {
+      const clubsView = state.view === 'clubs';
+      document.body.classList.toggle('view-clubs', clubsView);
+      viewBtns.forEach((b) => b.setAttribute('aria-selected', b.dataset.view === state.view));
+      els.search.placeholder = clubsView
+        ? 'Search club, e.g. Malmö'
+        : (narrow ? 'Search name or category' : 'Search athlete or category, e.g. M-58');
+      els.search.setAttribute('aria-label', clubsView ? 'Search clubs' : 'Search athletes and categories');
+      els.legend.textContent = clubsView && clubData
+        ? clubData.competitions.map((c) => `${COMP_ABBR[c.id] || c.id} = ${c.name}`).join(' · ')
+        : athleteLegend;
+    };
+    viewBtns.forEach((btn) => btn.addEventListener('click', () => {
+      if (state.view === btn.dataset.view) return;
+      state.view = btn.dataset.view;
+      // A name search rarely makes sense in the other view, so start fresh
+      state.query = '';
+      els.search.value = '';
+      els.clear.classList.remove('visible');
+      applyView();
+      syncUrl();
+      render();
+    }));
+    applyView();
+
+    // Club data loads in the background; a failure here only affects the clubs view
+    clubsReq.then((json) => {
+      try {
+        clubData = json;
+        if (clubData) buildClubs();
+      } catch (err) {
+        clubData = null;
+      }
+      clubsLoading = false;
+      applyView();
+      if (state.view === 'clubs') render();
+    });
 
     els.search.value = state.query;
     els.clear.classList.toggle('visible', !!state.query);
