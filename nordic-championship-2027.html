@@ -179,6 +179,8 @@
     .btn.primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
     #panel-poomsae .btn.primary { background: var(--amber); color: #2a1404; box-shadow: 0 12px 32px rgba(245, 154, 44, .3); }
     #panel-poomsae .btn.primary:hover { background: #DD8418; }
+    .btn.amber { background: var(--amber); color: #2a1404; box-shadow: 0 12px 32px rgba(245, 154, 44, .3); }
+    .btn.amber:hover { background: #DD8418; transform: translateY(-1px); }
     .btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); }
     .btn.ghost:hover { border-color: var(--amber); }
     .btn.wa { background: #1FA855; }
@@ -369,7 +371,7 @@
         "location": { "@id": "https://tkdhub.app/nordic-championship-2027#venue" },
         "organizer": { "@type": "SportsOrganization", "name": "Kristianstad Taekwondo" },
         "superEvent": { "@id": "https://tkdhub.app/nordic-championship-2027#event" },
-        "offers": { "@type": "Offer", "name": "Athlete entry (international clubs)", "price": "60", "priceCurrency": "EUR", "url": "https://www.tpss.eu/", "validThrough": "2027-01-07T23:59:00+01:00", "availability": "https://schema.org/InStock" }
+        "offers": { "@type": "Offer", "name": "Athlete entry (international clubs)", "price": "60", "priceCurrency": "EUR", "url": "https://newtpss.eu/CheckTournament.aspx?Code=nVSiGzVaaIL3S%2bAU0AY29Q87%2b9qL%2b6osHC0M3xm3FAQ%3d", "validThrough": "2027-01-07T23:59:00+01:00", "availability": "https://schema.org/InStock" }
       },
       {
         "@type": "SportsEvent",
@@ -386,7 +388,7 @@
         "location": { "@id": "https://tkdhub.app/nordic-championship-2027#venue" },
         "organizer": { "@type": "SportsOrganization", "name": "Kristianstad Taekwondo" },
         "superEvent": { "@id": "https://tkdhub.app/nordic-championship-2027#event" },
-        "offers": { "@type": "Offer", "name": "Entry per individual/pair/team (international clubs)", "price": "60", "priceCurrency": "EUR", "url": "https://www.tpss.eu/", "validThrough": "2027-01-07T23:59:00+01:00", "availability": "https://schema.org/InStock" }
+        "offers": { "@type": "Offer", "name": "Entry per individual/pair/team (international clubs)", "price": "60", "priceCurrency": "EUR", "url": "https://newtpss.eu/CheckTournament.aspx?Code=L1dXzRTzL5%2f%2bIB%2bsyj7hjgcSpt8%2b%2brY9TG4th%2bIJo%2bo%3d", "validThrough": "2027-01-07T23:59:00+01:00", "availability": "https://schema.org/InStock" }
       },
       {
         "@type": "StadiumOrArena",
@@ -406,7 +408,7 @@
         "mainEntity": [
           { "@type": "Question", "name": "When is the Nordic Taekwondo Championships 2027?", "acceptedAnswer": { "@type": "Answer", "text": "Kyorugi is on Saturday 23 January 2027 and Poomsae on Sunday 24 January 2027. Kyorugi weigh-in is Friday 22 January 17:00–20:00, Poomsae check-in Saturday 23 January 17:00–20:00." } },
           { "@type": "Question", "name": "Where is the Nordic Championship 2027 held?", "acceptedAnswer": { "@type": "Answer", "text": "Kristianstad Arena, Västra Storgatan 69, 291 54 Kristianstad, Sweden." } },
-          { "@type": "Question", "name": "How do I register for NM27?", "acceptedAnswer": { "@type": "Answer", "text": "Clubs register their athletes on TPSS (www.tpss.eu) under “Nordic Championships 2027 Kyorugi” or “Nordic Championships 2027 Poomsae”. The registration and payment deadline is 7 January 2027." } },
+          { "@type": "Question", "name": "How do I register for NM27?", "acceptedAnswer": { "@type": "Answer", "text": "Clubs register their athletes on TPSS (newtpss.eu) under “Nordic Championships 2027 Kyorugi” or “Nordic Championships 2027 Poomsae”. The registration and payment deadline is 7 January 2027." } },
           { "@type": "Question", "name": "What is the entry fee?", "acceptedAnswer": { "@type": "Answer", "text": "International clubs: €60 per athlete (Kyorugi) or per individual/pair/team (Poomsae) plus a €5 transaction fee. Swedish clubs: 600 SEK. Late fee €25 per athlete after 7 January." } },
           { "@type": "Question", "name": "Which countries can compete?", "acceptedAnswer": { "@type": "Answer", "text": "Denmark, Estonia, Faroe Islands, Finland, Iceland, Latvia, Lithuania, Norway and Sweden." } },
           { "@type": "Question", "name": "What is the minimum grade?", "acceptedAnswer": { "@type": "Answer", "text": "4th Kup/Gup and higher in both Kyorugi and Poomsae. Poomsae athletes must be at least 12 years old." } }
@@ -531,12 +533,16 @@
         </div>
 
         <div class="btn-row" style="margin-top:22px">
-          <a class="btn primary" href="https://www.tpss.eu/" target="_blank" rel="noopener">
-            Open TPSS
+          <a class="btn primary" href="https://newtpss.eu/CheckTournament.aspx?Code=nVSiGzVaaIL3S%2bAU0AY29Q87%2b9qL%2b6osHC0M3xm3FAQ%3d" target="_blank" rel="noopener">
+            Register Kyorugi
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a class="btn amber" href="https://newtpss.eu/CheckTournament.aspx?Code=L1dXzRTzL5%2f%2bIB%2bsyj7hjgcSpt8%2b%2brY9TG4th%2bIJo%2bo%3d" target="_blank" rel="noopener">
+            Register Poomsae
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
           </a>
         </div>
-        <p class="muted small" style="margin-top:10px">On TPSS, find <b style="color:var(--text)">Nordic Championships 2027</b> (<b style="color:var(--orange)">Kyorugi</b> / <b style="color:var(--amber)">Poomsae</b>) in the competition list – each discipline has its own entry.</p>
+        <p class="muted small" style="margin-top:10px">Each button opens the competition directly on TPSS – <b style="color:var(--orange)">Kyorugi</b> and <b style="color:var(--amber)">Poomsae</b> are separate entries.</p>
 
         <div id="payment" style="margin-top:26px">
           <h3>Payment · Kristianstad Taekwondo</h3>
@@ -674,7 +680,7 @@
         <div class="card">
           <h3>Livestream &amp; IVR</h3>
           <p class="muted" style="margin-top:10px">ReStrike provides Instant Video Replay, YouTube livestream of all Cadet, Junior, Senior and Masters matches, and event photography. Coaches can ask before a match for it not to be streamed.</p>
-          <p class="muted small" style="margin-top:10px">Draw &amp; results: <a href="https://www.tpss.eu/" target="_blank" rel="noopener">tpss.eu</a> and the WhatsApp group.</p>
+          <p class="muted small" style="margin-top:10px">Draw &amp; results: <a href="https://newtpss.eu/CheckTournament.aspx?Code=nVSiGzVaaIL3S%2bAU0AY29Q87%2b9qL%2b6osHC0M3xm3FAQ%3d" target="_blank" rel="noopener">TPSS</a> and the WhatsApp group.</p>
         </div>
       </div>
 
@@ -785,7 +791,7 @@
         </div>
         <div class="card">
           <h3>Livestream</h3>
-          <p class="muted" style="margin-top:10px">ReStrike livestreams Cadet, Junior and Senior categories on YouTube and covers event photography. Draw, results and timetable on <a href="https://www.tpss.eu/" target="_blank" rel="noopener">tpss.eu</a>.</p>
+          <p class="muted" style="margin-top:10px">ReStrike livestreams Cadet, Junior and Senior categories on YouTube and covers event photography. Draw, results and timetable on <a href="https://newtpss.eu/CheckTournament.aspx?Code=L1dXzRTzL5%2f%2bIB%2bsyj7hjgcSpt8%2b%2brY9TG4th%2bIJo%2bo%3d" target="_blank" rel="noopener">TPSS</a>.</p>
         </div>
       </div>
 
@@ -949,7 +955,7 @@
       </div>
       <details><summary>When is the Nordic Taekwondo Championships 2027?</summary><p>Kyorugi on Saturday 23 January 2027 and Poomsae on Sunday 24 January 2027. Kyorugi weigh-in is Friday 22 January 17:00–20:00, Poomsae check-in Saturday 23 January 17:00–20:00.</p></details>
       <details><summary>Where is NM27 held?</summary><p>Kristianstad Arena, Västra Storgatan 69, 291 54 Kristianstad, Sweden. The official hotel, ProfilHotels Grand Kristianstad, is on the same street.</p></details>
-      <details><summary>How do I register?</summary><p>Clubs register their athletes on TPSS (tpss.eu) – find “Nordic Championships 2027 Kyorugi” or “Nordic Championships 2027 Poomsae” in the competition list. Registration and payment deadline: 7 January 2027.</p></details>
+      <details><summary>How do I register?</summary><p>Clubs register their athletes on TPSS: <a href="https://newtpss.eu/CheckTournament.aspx?Code=nVSiGzVaaIL3S%2bAU0AY29Q87%2b9qL%2b6osHC0M3xm3FAQ%3d" target="_blank" rel="noopener">Kyorugi</a> · <a href="https://newtpss.eu/CheckTournament.aspx?Code=L1dXzRTzL5%2f%2bIB%2bsyj7hjgcSpt8%2b%2brY9TG4th%2bIJo%2bo%3d" target="_blank" rel="noopener">Poomsae</a>. Registration and payment deadline: 7 January 2027.</p></details>
       <details><summary>What does it cost?</summary><p>International clubs pay €60 per athlete (Kyorugi) or per individual/pair/team (Poomsae) plus a €5 transaction fee. Swedish clubs pay 600 SEK. Late fee €25 per athlete after 7 January. Spectators 100 SEK / €10 per day.</p></details>
       <details><summary>Which countries can compete?</summary><p>Denmark, Estonia, Faroe Islands, Finland, Iceland, Latvia, Lithuania, Norway and Sweden.</p></details>
       <details><summary>What is the minimum grade and age?</summary><p>4th Kup/Gup and higher in both disciplines. Kyorugi starts at Cadets (12–14); Poomsae athletes must be at least 12. Age is based on birth year.</p></details>
